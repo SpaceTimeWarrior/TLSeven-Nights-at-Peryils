@@ -1,0 +1,12 @@
+{
+	"DIALOGUE":["Lets see the boss kidnaped me from my ship took all my weapons after crash landing",
+		"and placed a bomb on my neck that If I refused to work he would detonate it",
+		"...looks like a haunted building...great",
+		"what is with people trying to kidnap me",
+		"what year is this even...or universe...I just want to go home",
+		"what if I never get home...stop that Jem you can't keep thinking that way",
+		"the boss also said my magic will be extremely reduced with the bomb attached",
+		"(jem tries to light the building on fire and only gives off a small spark)",
+		"...great...well I guess I have to do work"],
+	"FIRST_PERSON":"true"
+} 

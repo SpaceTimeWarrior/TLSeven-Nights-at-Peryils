@@ -1,0 +1,52 @@
+{
+  "_resourceType": "scene",
+  "id": "248dfded-2bdc-4d16-bd37-fb3c12a295c3",
+  "_index": 27,
+  "name": "pre-night/data center access",
+  "backgroundId": "8c41d4f7-d51a-4469-a749-3fc88c43745a",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f6+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+009+0fb+009+0fb+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fe+004+0f10+004+0f10+004+0f1c+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_29",
+  "x": 1352,
+  "y": 1824,
+  "script": [
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 16,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 2,
+        "xsource": 0,
+        "ysource": 16
+      },
+      "id": "daeaf064-0160-4a2e-923e-fcbfafbf0014"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "01fcb778-18c7-4c8e-9170-ecc99c7cdec3",
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 16
+        },
+        "__collapse": false
+      },
+      "id": "2bb1a601-ef38-437e-81b8-edd623070a17"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

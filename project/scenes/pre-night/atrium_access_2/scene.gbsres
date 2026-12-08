@@ -1,0 +1,52 @@
+{
+  "_resourceType": "scene",
+  "id": "cfd29293-0886-42cc-afc8-abf635608e2f",
+  "_index": 25,
+  "name": "pre-night/atrium access 2",
+  "backgroundId": "f2f316f5-972c-40ba-aba6-edc5ac312c30",
+  "tilesetId": "",
+  "width": 60,
+  "height": 20,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f8+004+0f24+004+0f10+004+0f24+004+0fe+008+0f20+008+0fc+008+0f20+008+0fa+00c+0f1c+00c+0f8+00c+0f1c+00c+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+00c+0f1c+00c+0f8+00c+0f1c+00c+0f8+00a+0f20+00a+0fa+008+0f20+008+0fe+004+0f24+004+0f10+004+0f24+004+0ff8+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_27",
+  "x": 1496,
+  "y": 1808,
+  "script": [
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 16,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 2,
+        "xsource": 0,
+        "ysource": 18
+      },
+      "id": "1af4630b-cc35-4816-94e2-5995975fdebe"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "01fcb778-18c7-4c8e-9170-ecc99c7cdec3",
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 18
+        },
+        "__collapse": false
+      },
+      "id": "b6eb2590-ccee-4e81-b131-780b15e0e0bf"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

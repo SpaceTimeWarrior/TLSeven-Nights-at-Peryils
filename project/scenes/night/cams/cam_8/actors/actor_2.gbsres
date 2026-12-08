@@ -1,0 +1,194 @@
+{
+  "_resourceType": "actor",
+  "id": "77abe432-c3b2-45db-a876-e9454257af3b",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "47b486c6-622a-4201-ad0c-d8d5417c7e2d",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_42",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "35"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+            },
+            "id": "f30c5875-f3a7-4b72-a7c3-a9ac4af6752b"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "36"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 12
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "894a8353-f160-4ff9-9fd8-c1cb643a5e12"
+                },
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "d28ca176-95be-41b6-a456-4640dcdee69c",
+                    "priority": "medium",
+                    "pitch": 4,
+                    "frequency": 200,
+                    "duration": 0.5,
+                    "wait": true,
+                    "effect": 0
+                  },
+                  "id": "1d9baf29-03c1-438f-b38d-1e495406ba76"
+                }
+              ],
+              "false": []
+            },
+            "id": "a4a3e0a9-064e-49d8-a3c6-08de404c721f"
+          }
+        ],
+        "false": []
+      },
+      "id": "a8f0fce2-65e6-4d13-a2b0-def18c04fedf"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "35"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+            },
+            "id": "23946969-de35-410e-ac08-b4d4a0163781"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "36"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 12
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+                  "args": {
+                    "actorId": "$self$"
+                  },
+                  "id": "5e0922bf-83cb-4ca4-a250-aa9b5dbd84b5"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteSheetId": "47b486c6-622a-4201-ad0c-d8d5417c7e2d"
+                  },
+                  "id": "04ba3f46-569f-4891-8004-b990bb23eb7c"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteSheetId": "057b022a-206f-498e-8f88-3e08817fabc8"
+                  },
+                  "id": "d131eed3-2a56-4e23-add8-b4cfd239b871"
+                },
+                {
+                  "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+                  "args": {
+                    "actorId": "$self$"
+                  },
+                  "id": "057646ee-b6c2-44d4-92cd-ddac8aef5f98"
+                }
+              ]
+            },
+            "id": "b3a67f59-80e9-4e8e-91ac-92ba04b08a40"
+          }
+        ],
+        "false": []
+      },
+      "id": "042ed919-00f2-45f2-bc89-7c95125320a9"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 15,
+  "y": 13,
+  "_index": 1
+}

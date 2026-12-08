@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "40dee797-2da0-44d2-ba5b-2699383dd526",
+  "name": "shift end",
+  "symbol": "bg_shift_end",
+  "tileColors": "",
+  "filename": "shift end.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

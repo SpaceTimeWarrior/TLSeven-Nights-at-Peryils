@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "124a6c20-c33d-4551-8024-b11ec5cedc56",
+  "name": "cam5",
+  "symbol": "bg_cam5",
+  "tileColors": "",
+  "filename": "cam5.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

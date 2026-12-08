@@ -1,0 +1,9 @@
+{"DIALOGUE":
+	[
+		["...", "Jem"],
+		["I Hope I get to see my family again", "Jem"],
+		["You will one way or another", "Old Man"],
+		["What do you mean by that", "Jem"],
+		["Everyone eventually makes it down here but few make it to the top of the tower","Old Man"],
+	]
+} 

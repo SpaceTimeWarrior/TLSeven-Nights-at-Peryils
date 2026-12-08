@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "125ebc9b-c7d3-46cd-a5d1-6fa19987d57f",
+  "name": "shift end numbers",
+  "symbol": "tileset_shift_end_numbers",
+  "width": 10,
+  "height": 1,
+  "imageWidth": 80,
+  "imageHeight": 8,
+  "filename": "shift end numbers.png"
+}

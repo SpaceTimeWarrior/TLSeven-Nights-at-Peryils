@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "aa8ee205-d91b-48ba-af22-367f6f38e8f3",
+  "name": "static",
+  "symbol": "tileset_static",
+  "width": 2,
+  "height": 2,
+  "imageWidth": 16,
+  "imageHeight": 16,
+  "filename": "static.png"
+}

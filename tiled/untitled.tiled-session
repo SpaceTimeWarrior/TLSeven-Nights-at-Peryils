@@ -1,0 +1,138 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "data center connection.tmx",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "Tilesets/atrium.tmx": {
+            "scale": 2,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 250,
+                "y": 203.25
+            }
+        },
+        "Tilesets/foxflame_GB.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/temporal_light_tileset.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "Tilesets/temporal_light_tileset2.tsx": {
+            "scaleInDock": 4,
+            "scaleInEditor": 1
+        },
+        "assembly connection.tmx": {
+            "scale": 4,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 80,
+                "y": 144.125
+            }
+        },
+        "atrium access 1.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 240,
+                "y": 71.75
+            }
+        },
+        "atrium access 2.tmx": {
+            "scale": 2.4086458333333334,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 239.9688621718635,
+                "y": 79.92042555031786
+            }
+        },
+        "atrium access vent.tmx": {
+            "scale": 4,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 80,
+                "y": 71.875
+            }
+        },
+        "data center connection.tmx": {
+            "scale": 4,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 93,
+                "y": 82.875
+            }
+        },
+        "main office pre night.tmx": {
+            "scale": 2,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 196.5,
+                "y": 72.75
+            }
+        },
+        "office access 1 pre night.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 356.5,
+                "y": 72.75
+            }
+        },
+        "office access 2 pre night.tmx": {
+            "scale": 3,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 240,
+                "y": 79.83333333333334
+            }
+        },
+        "office access vent.tmx": {
+            "scale": 5.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 80,
+                "y": 71.9090909090909
+            }
+        }
+    },
+    "map.height": 18,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 20,
+    "openFiles": [
+        "Tilesets/foxflame_GB.tsx",
+        "Tilesets/temporal_light_tileset.tsx",
+        "Tilesets/temporal_light_tileset2.tsx",
+        "main office pre night.tmx",
+        "office access 1 pre night.tmx",
+        "office access 2 pre night.tmx",
+        "office access vent.tmx",
+        "atrium access vent.tmx",
+        "atrium access 1.tmx",
+        "atrium access 2.tmx",
+        "assembly connection.tmx",
+        "data center connection.tmx"
+    ],
+    "project": "untitled.tiled-project",
+    "recentFiles": [
+        "Tilesets/foxflame_GB.tsx",
+        "Tilesets/temporal_light_tileset.tsx",
+        "Tilesets/temporal_light_tileset2.tsx",
+        "main office pre night.tmx",
+        "office access 1 pre night.tmx",
+        "office access 2 pre night.tmx",
+        "office access vent.tmx",
+        "atrium access vent.tmx",
+        "atrium access 1.tmx",
+        "atrium access 2.tmx",
+        "assembly connection.tmx",
+        "data center connection.tmx"
+    ]
+}

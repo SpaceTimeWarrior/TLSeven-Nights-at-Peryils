@@ -1,0 +1,209 @@
+{
+  "_resourceType": "actor",
+  "id": "83837ace-5faf-49b7-9a99-f1d3b1ca6011",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "47b486c6-622a-4201-ad0c-d8d5417c7e2d",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_44",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "35"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+            },
+            "id": "6ee2b393-c68d-49b5-9702-30c6fbb1c9a1"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "or",
+                "valueA": {
+                  "type": "eq",
+                  "valueA": {
+                    "type": "variable",
+                    "value": "36"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 4
+                  }
+                },
+                "valueB": {
+                  "type": "eq",
+                  "valueA": {
+                    "type": "variable",
+                    "value": "36"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 6
+                  }
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "80f5cc83-c410-4c04-a0af-ad5e9f4d97dd"
+                }
+              ],
+              "false": []
+            },
+            "id": "f597bffd-5be7-4844-b3bd-eebd0b8d0d10"
+          }
+        ],
+        "false": []
+      },
+      "id": "6416387a-d7b9-4ffe-a290-a62bed3ae673"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "35"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+            },
+            "id": "7e812f95-d385-4749-860b-7d0a30f8e6a3"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "or",
+                "valueA": {
+                  "type": "eq",
+                  "valueA": {
+                    "type": "variable",
+                    "value": "36"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 4
+                  }
+                },
+                "valueB": {
+                  "type": "eq",
+                  "valueA": {
+                    "type": "variable",
+                    "value": "36"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 6
+                  }
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+                  "args": {
+                    "actorId": "$self$"
+                  },
+                  "id": "4fe7b87e-45ba-47be-98c1-77393e795805"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteSheetId": "47b486c6-622a-4201-ad0c-d8d5417c7e2d"
+                  },
+                  "id": "eef9f1c0-2dee-49fd-a08c-07645769cce4"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteSheetId": "057b022a-206f-498e-8f88-3e08817fabc8"
+                  },
+                  "id": "9ff00205-6ee5-4fd3-be50-57bb6948a503"
+                },
+                {
+                  "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+                  "args": {
+                    "actorId": "$self$"
+                  },
+                  "id": "586133d6-e834-430a-8337-df6b2285e2d6"
+                }
+              ]
+            },
+            "id": "8abfa05d-5981-4667-91d6-25e8fd097eeb"
+          }
+        ],
+        "false": []
+      },
+      "id": "9d7f57ab-5238-4d5f-8917-262b3a9ed8b3"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 13,
+  "y": 10,
+  "_index": 2
+}

@@ -1,0 +1,52 @@
+{
+  "_resourceType": "scene",
+  "id": "691b3570-09e1-43af-b963-39a43edeff2a",
+  "_index": 16,
+  "name": "pre-night/office access 2",
+  "backgroundId": "610ead7c-850c-488f-bfed-515709f75500",
+  "tilesetId": "",
+  "width": 60,
+  "height": 20,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f6+004+0f28+004+0fc+004+0f28+004+0fa+008+0f24+008+0f8+008+0ff+002+0f13+008+0f6+0038+0f4+0038+0f4+0038+0f4+0038+0f4+0038+0f4+0038+0f4+0038+0f4+0038+0f4+00a+0f24+00a+0f6+008+0f24+008+0fa+004+0f28+004+0fc+004+0f28+004+0ff6+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_19",
+  "x": 840,
+  "y": 1760,
+  "script": [
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 16,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 2,
+        "xsource": 0,
+        "ysource": 18
+      },
+      "id": "23bff0aa-f46a-4db4-8693-1fff3bc3f8de"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "01fcb778-18c7-4c8e-9170-ecc99c7cdec3",
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 18
+        },
+        "__collapse": false
+      },
+      "id": "842f331c-79f9-45d5-828f-8b41fc999de8"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

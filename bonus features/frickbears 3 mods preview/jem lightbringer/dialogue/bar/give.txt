@@ -1,0 +1,20 @@
+{
+	"Fritz":
+	[
+		["(Oh they have a animatronic why not use this item I \"borrowed\" to study her)","Fritz"],
+		["(I guess I can play along...I hope this isn't a mistake)","Jem"],
+		["Fritz tried to use a deathcoin on jem. she seemed to go limp with her mouth open", ""],
+		["Looks like ok fur...sturdy skeleton...life like mouth...but where is the aggressuity dial", "Fritz"],
+		["fritz starts to frisk jem starting with the shoulders working doen and stopping near hips", ""],
+		["(He finally went too far)","Jem"],
+		["jem closed her mouth and punched Fritz in the face...Tipsy gave Fritz a diapproving look",""],
+		["I am not a robot you lunatic...but I might need someone else to get out of here","Jem"],
+		["You look like one...like a beutiful foxy...and thank you I accept your response","Fritz"],
+		["...thank you ... I guess but please don't put your head in my mouth again unless you want to lose it","Jem"],
+		["...got it","Fritz"],
+		["and before you get any Ideas I am married to someone else","Jem"],
+		["looks like I have to add a few more rules for y'all after this","Tipsy"],
+		["...I'll tell you what if we survive this I will make you a custom animatronic","Jem"],
+		["(Fritz looks at Jem like some sort of goddess) OK","Fritz"]
+	]
+}

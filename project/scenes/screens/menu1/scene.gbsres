@@ -1,0 +1,73 @@
+{
+  "_resourceType": "scene",
+  "id": "8c44ad2c-5a64-47f8-a659-3278573f56d1",
+  "_index": 40,
+  "name": "screens/menu1",
+  "backgroundId": "06a3911c-ba59-437a-aadb-7b0c17a00a4a",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_48",
+  "x": 2880,
+  "y": 328,
+  "script": [
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_REPLACE_TILE_XY",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              },
+              "tilesetId": "18cdae34-0ff9-471e-afe6-1adae0534507",
+              "tileIndex": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "b4028b4c-4494-4334-9e35-d3be25c7aa47"
+          },
+          {
+            "command": "EVENT_REPLACE_TILE_XY",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 4
+              },
+              "tilesetId": "18cdae34-0ff9-471e-afe6-1adae0534507",
+              "tileIndex": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "47e76ab4-50e0-4bec-b980-09db1c16f7d5"
+          }
+        ]
+      },
+      "id": "5c39c03b-6b84-4c40-8bfc-7949030497eb"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "playerSpriteSheetId": "057b022a-206f-498e-8f88-3e08817fabc8"
+}

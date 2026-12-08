@@ -1,0 +1,3271 @@
+{
+  "_resourceType": "script",
+  "id": "e5cbb269-869f-422a-bbf3-ce59f4f04aa7",
+  "name": "enemy movement",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_7",
+  "script": [
+    {
+      "command": "EVENT_SWITCH",
+      "args": {
+        "variable": "55",
+        "choices": 7,
+        "__collapseCase0": true,
+        "__collapseCase1": true,
+        "__collapseCase2": true,
+        "__collapseCase3": true,
+        "__collapseCase4": true,
+        "__collapseCase5": true,
+        "__collapseCase6": true,
+        "__collapseCase7": false,
+        "__collapseCase8": false,
+        "__collapseCase9": false,
+        "__collapseCase10": false,
+        "__collapseCase11": false,
+        "__collapseCase12": false,
+        "__collapseCase13": false,
+        "__collapseCase14": false,
+        "__collapseCase15": false,
+        "__collapseElse": false,
+        "value9": {
+          "type": "number",
+          "value": 0
+        },
+        "value5": {
+          "type": "number",
+          "value": 0
+        },
+        "value6": {
+          "type": "number",
+          "value": 6
+        }
+      },
+      "children": {
+        "true0": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "ember movement"
+            },
+            "id": "91ff143a-8f9a-4a74-8418-e9dfdc239319"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "26"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "56",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 100
+                      }
+                    }
+                  },
+                  "id": "1490241b-7ee6-4540-bc75-bb7e49df6824"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "lte",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "56"
+                      },
+                      "valueB": {
+                        "type": "variable",
+                        "value": "28"
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                        },
+                        "id": "04fceb37-53e5-4434-a9a7-70dee8c4e9c6"
+                      },
+                      {
+                        "command": "EVENT_SWITCH",
+                        "args": {
+                          "variable": "27",
+                          "choices": 10,
+                          "__collapseCase0": true,
+                          "__collapseCase1": false,
+                          "__collapseCase2": false,
+                          "__collapseCase3": false,
+                          "__collapseCase4": false,
+                          "__collapseCase5": false,
+                          "__collapseCase6": false,
+                          "__collapseCase7": false,
+                          "__collapseCase8": false,
+                          "__collapseCase9": false,
+                          "__collapseCase10": false,
+                          "__collapseCase11": false,
+                          "__collapseCase12": false,
+                          "__collapseCase13": false,
+                          "__collapseCase14": false,
+                          "__collapseCase15": false,
+                          "__collapseElse": false,
+                          "value0": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "value1": {
+                            "type": "number",
+                            "value": 1
+                          },
+                          "value2": {
+                            "type": "number",
+                            "value": 2
+                          },
+                          "value3": {
+                            "type": "number",
+                            "value": 3
+                          },
+                          "value4": {
+                            "type": "number",
+                            "value": 4
+                          },
+                          "value5": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "value6": {
+                            "type": "number",
+                            "value": 6
+                          },
+                          "value7": {
+                            "type": "number",
+                            "value": 7
+                          },
+                          "value8": {
+                            "type": "number",
+                            "value": 8
+                          },
+                          "value9": {
+                            "type": "number",
+                            "value": 9
+                          }
+                        },
+                        "children": {
+                          "true0": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "50"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to ember and increment the pos"
+                                    },
+                                    "id": "8f892a6e-a478-4a94-a2ae-cc6bf243f324"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "27"
+                                    },
+                                    "id": "45be2c5e-a77e-4341-8d85-d9d1e26ba826"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "50",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 2
+                                      }
+                                    },
+                                    "id": "812edd15-d41f-436e-864e-21b2f5f8a634"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0,
+                                      "__collapse": false
+                                    },
+                                    "id": "9e4a67b3-a01f-434a-9f4c-5236a23c8fed"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "bc2ee3fa-8573-45cf-aad1-8ba39ce30158"
+                            }
+                          ],
+                          "true1": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "48"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to ember and increment the pos"
+                                    },
+                                    "id": "6d3f1624-1b4c-4d50-b4e2-1b672c8cca33"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "27"
+                                    },
+                                    "id": "c909f943-ff0e-48a0-955f-e79f6e6b82f6"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "48",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 2
+                                      }
+                                    },
+                                    "id": "98cb1ffe-0afd-4f73-9b5d-9951beebe895"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "ec0cb817-0310-4b21-b266-88dd7442d613"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "50",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "03808053-98f2-4bc2-b101-fc27940a74e5"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0,
+                                      "__collapse": false
+                                    },
+                                    "id": "58def9de-2f95-40f6-b3c4-3b2f576ac0af"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "f6cee8e3-6769-43b4-ab89-b201c646a7ed"
+                            }
+                          ],
+                          "true2": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "46"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to ember and increment the pos"
+                                    },
+                                    "id": "645e698a-3717-41bc-922a-ce6060c4f07e"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "27"
+                                    },
+                                    "id": "903f5988-354a-4447-8202-e242bb840951"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "46",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 2
+                                      }
+                                    },
+                                    "id": "b2d05902-7da4-4501-98f8-b55de4436ab8"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "de476863-8a47-46bf-84d2-29fb2583659d"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "48",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "d232b2f9-c2ac-418f-865e-bf4fd4d9703a"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "58",
+                                      "value": {
+                                        "type": "rnd",
+                                        "value": {
+                                          "type": "number",
+                                          "value": 2
+                                        }
+                                      }
+                                    },
+                                    "id": "93fed7ff-da67-4f9e-8293-97539c8cc7d2"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0,
+                                      "__collapse": true
+                                    },
+                                    "id": "c7046342-ef22-41ff-be76-cec24ded4f09"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "9d4db1bf-5a0d-401a-85ea-8dd6e2d7395b"
+                            }
+                          ],
+                          "true3": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "58"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": true,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_GROUP",
+                                    "args": {
+                                      "__comment": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "44"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_GROUP",
+                                                "args": {
+                                                  "__collapse": false
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "command": "EVENT_COMMENT",
+                                                      "args": {
+                                                        "text": "path is empty then set the path to ember and increment the pos"
+                                                      },
+                                                      "id": "9487c957-f3aa-4b5e-8af6-611c4abd0ff6"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_INC_VALUE",
+                                                      "args": {
+                                                        "variable": "27"
+                                                      },
+                                                      "id": "bf9b2581-f5f7-4dec-b3f6-8fafa97ddd3e"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SET_VALUE",
+                                                      "args": {
+                                                        "variable": "44",
+                                                        "value": {
+                                                          "type": "number",
+                                                          "value": 2
+                                                        }
+                                                      },
+                                                      "id": "c870569b-056b-4186-b1f8-f95a68a5f871"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_COMMENT",
+                                                      "args": {
+                                                        "text": "reset the old room"
+                                                      },
+                                                      "id": "9c3afab4-c84e-464c-b15c-7cd98c6b3a7e"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SET_VALUE",
+                                                      "args": {
+                                                        "variable": "46",
+                                                        "value": {
+                                                          "type": "number",
+                                                          "value": 0
+                                                        }
+                                                      },
+                                                      "id": "7c2b9849-d855-4950-bbdd-dc2cb643861c"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                      "args": {
+                                                        "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                                        "priority": "medium",
+                                                        "pitch": 4,
+                                                        "frequency": 200,
+                                                        "duration": 0.5,
+                                                        "wait": true,
+                                                        "effect": 0,
+                                                        "__collapse": false
+                                                      },
+                                                      "id": "6564c1ed-ab4b-46e1-917c-fc963e2de704"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "3c820471-3cb8-4fc9-949c-c6903674e3ba"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "fba38d78-7246-41b0-8df1-ef8af388177f"
+                                        }
+                                      ]
+                                    },
+                                    "id": "2c3c3f17-99cb-4dca-85a0-f6c80becfcee"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_GROUP",
+                                    "args": {
+                                      "__comment": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "45"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_GROUP",
+                                                "args": {
+                                                  "__collapse": false
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "command": "EVENT_COMMENT",
+                                                      "args": {
+                                                        "text": "path is empty then set the path to ember and increment the pos"
+                                                      },
+                                                      "id": "38db6b50-0ea6-4cf5-8702-0f574c12580f"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SET_VALUE",
+                                                      "args": {
+                                                        "variable": "27",
+                                                        "value": {
+                                                          "type": "number",
+                                                          "value": 7
+                                                        }
+                                                      },
+                                                      "id": "8a8ef2c6-7052-44a9-9bf3-52b4dce767fc"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SET_VALUE",
+                                                      "args": {
+                                                        "variable": "45",
+                                                        "value": {
+                                                          "type": "number",
+                                                          "value": 2
+                                                        }
+                                                      },
+                                                      "id": "6f872d8d-7610-4e16-9a9c-09fc454c74e9"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_COMMENT",
+                                                      "args": {
+                                                        "text": "reset the old room"
+                                                      },
+                                                      "id": "0612137d-a130-49bf-8d87-49f407f34efc"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SET_VALUE",
+                                                      "args": {
+                                                        "variable": "46",
+                                                        "value": {
+                                                          "type": "number",
+                                                          "value": 0
+                                                        }
+                                                      },
+                                                      "id": "d2812fde-4df3-4bfa-b245-02d28efdbc03"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                      "args": {
+                                                        "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                                        "priority": "medium",
+                                                        "pitch": 4,
+                                                        "frequency": 200,
+                                                        "duration": 0.5,
+                                                        "wait": true,
+                                                        "effect": 0,
+                                                        "__collapse": false
+                                                      },
+                                                      "id": "890ad63d-6ecb-40bd-96d6-c8c1e45c1de0"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "a6d6ad18-c8cd-468a-8bea-918198e1321f"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "8bf0d883-013f-4e43-a206-eeae49473c51"
+                                        }
+                                      ]
+                                    },
+                                    "id": "4b383c29-1f27-447b-b05b-94d9f04c1ccb"
+                                  }
+                                ]
+                              },
+                              "id": "03fd72e4-7c39-4b02-886e-5739a3d7f250"
+                            }
+                          ],
+                          "true4": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "42"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false,
+                                "__comment": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "284168da-c11f-497a-86fe-a622fe992750"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "27"
+                                    },
+                                    "id": "e0f27868-1620-4a1a-b2df-f2ceb79a5ced"
+                                  },
+                                  {
+                                    "command": "EVENT_CALL_CUSTOM_EVENT",
+                                    "args": {
+                                      "customEventId": "0718bf5c-453a-4106-8320-7bafb4ec3375",
+                                      "$variable[V0]$": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "e717d2ee-540c-46f1-bc4d-7f6b8403389f"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "42",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 2
+                                      }
+                                    },
+                                    "id": "a41b6d9c-5910-47e1-beca-1400b22e4ce5"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "455782bb-392c-4480-b849-d8ac1f2f371b"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "44",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "f486532e-6f14-4c31-997c-e3e9c9c5db54"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0,
+                                      "__collapse": true
+                                    },
+                                    "id": "52fe7c8b-7688-43cb-9505-ca737bc0ef6a"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "4a1fe154-2603-4169-acdb-1c75d79a3dd7"
+                            }
+                          ],
+                          "true5": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "41"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "339e7ef8-d3b7-4341-acf4-9df262d7417b"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "27"
+                                    },
+                                    "id": "2e685c8e-cd95-408c-ba34-24bd01b2da78"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "41",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 2
+                                      }
+                                    },
+                                    "id": "57a46889-c361-4de4-bfe5-1fabd293f181"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "5dcb1136-3759-4799-826d-c4566e044cba"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "42",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "98d382db-7d3d-4ed9-8f35-765e03fbdbbd"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0,
+                                      "__collapse": true
+                                    },
+                                    "id": "90e958ed-662c-493e-9b8d-08a39cf148b4"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "b1ed68f4-636b-432a-9405-1db9f5305b52"
+                            }
+                          ],
+                          "true6": [
+                            {
+                              "command": "EVENT_GROUP",
+                              "args": {
+                                "__collapse": true
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_TIMER_DISABLE",
+                                    "args": {
+                                      "timer": 1
+                                    },
+                                    "id": "e4b6c826-b9be-4e93-923f-ed580319f3ea"
+                                  },
+                                  {
+                                    "command": "EVENT_SWITCH_SCENE",
+                                    "args": {
+                                      "sceneId": "bd59b987-3c12-401c-99e4-2fe3433037b5",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 0
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 0
+                                      },
+                                      "direction": "",
+                                      "fadeSpeed": "2",
+                                      "__collapse": true
+                                    },
+                                    "id": "46976627-c699-4972-ba9d-90f2377e457e"
+                                  }
+                                ]
+                              },
+                              "id": "5c004521-bba3-4cec-ae92-8b70e4666a9b"
+                            }
+                          ],
+                          "true7": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "43"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false,
+                                "__comment": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to ember and increment the pos"
+                                    },
+                                    "id": "826a9c85-ad86-414c-bee5-29d70386a3b8"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "27"
+                                    },
+                                    "id": "58b77fd2-0e72-4fa4-b29b-f9b6df98ccea"
+                                  },
+                                  {
+                                    "command": "EVENT_CALL_CUSTOM_EVENT",
+                                    "args": {
+                                      "customEventId": "0718bf5c-453a-4106-8320-7bafb4ec3375",
+                                      "$variable[V0]$": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "04af55d0-3f18-4e02-8527-05229db70327"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "43",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 2
+                                      }
+                                    },
+                                    "id": "fb526124-9357-479a-99bb-8a5896ee3866"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "692b1686-4536-4898-8238-19827866e44f"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "45",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "ff28f65b-b106-4cdf-a0c6-85eb8ab95ddd"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "28641d0c-795b-45ce-8a50-f7c77df2fa6f"
+                            }
+                          ],
+                          "true8": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "59"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": true
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to ember and increment the pos"
+                                    },
+                                    "id": "29085e41-9335-4ad1-acd7-646a5aaf429f"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "27",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 6
+                                      }
+                                    },
+                                    "id": "83aed514-3dd2-4c35-919c-3794eed91e08"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "59",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 2
+                                      }
+                                    },
+                                    "id": "bb164834-49a6-4ec3-9583-71e6248f3233"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "93d4128f-8ca7-41f8-b157-d6c00136818f"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "43",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "1a88f4cd-ce9a-499c-a7e0-c1634de4059a"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "d20dd660-c963-4a17-96f7-48fcc2db32fd",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0,
+                                      "__collapse": false
+                                    },
+                                    "id": "9434bbd0-b107-4cef-a242-6d1b86b2840e"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "799ab95b-a03d-4e53-bf8c-4bccfa72529b"
+                            }
+                          ],
+                          "true9": [
+                            {
+                              "command": "EVENT_GROUP",
+                              "args": {
+                                "__collapse": true
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_TIMER_DISABLE",
+                                    "args": {
+                                      "timer": 1
+                                    },
+                                    "id": "a1a57cfa-9c8e-4d2b-9ce5-36876eae3306"
+                                  },
+                                  {
+                                    "command": "EVENT_SWITCH_SCENE",
+                                    "args": {
+                                      "sceneId": "bd59b987-3c12-401c-99e4-2fe3433037b5",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 0
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 0
+                                      },
+                                      "direction": "",
+                                      "fadeSpeed": "2",
+                                      "__collapse": true
+                                    },
+                                    "id": "c49a95e4-2752-4c24-884b-ab55af6f3b08"
+                                  }
+                                ]
+                              },
+                              "id": "545c97fe-bf79-4576-a2f1-07be65247384"
+                            }
+                          ],
+                          "true10": [],
+                          "true11": [],
+                          "true12": [],
+                          "true13": [],
+                          "true14": [],
+                          "true15": [],
+                          "false": [
+                            {
+                              "command": "EVENT_INC_VALUE",
+                              "args": {
+                                "variable": "27"
+                              },
+                              "id": "36638dd7-1488-4675-af54-367787a943c7"
+                            }
+                          ]
+                        },
+                        "id": "ed1a2a79-7b72-4af4-bffa-d7e31c9fd094"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "f827a8ae-3084-45f7-bd13-5343cf4e7eff"
+                }
+              ],
+              "false": []
+            },
+            "id": "5d9d168b-73ae-42eb-8ead-f9322e38c252"
+          }
+        ],
+        "true1": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "jem movement"
+            },
+            "id": "63a9f257-6203-4034-a3ec-d57d0b728c79"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "29"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "56",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 100
+                      }
+                    }
+                  },
+                  "id": "f0326250-70ae-4a22-828e-878cd10b4655"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "lte",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "56"
+                      },
+                      "valueB": {
+                        "type": "variable",
+                        "value": "31"
+                      }
+                    },
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "jem path\nrooms 14->8 or 9->11->5\nif night 4 or later on first attack\n5->12->Data (on first damage will halve your income permanently for the run as well as locking nights 6 and 7)\notherwise update only every 2 updates\n5->10->you"
+                        },
+                        "id": "4cf352fd-540e-4ddf-81de-aa9bf017cca4"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "or",
+                            "valueA": {
+                              "type": "lte",
+                              "valueA": {
+                                "type": "variable",
+                                "value": "8"
+                              },
+                              "valueB": {
+                                "type": "number",
+                                "value": 3
+                              }
+                            },
+                            "valueB": {
+                              "type": "gte",
+                              "valueA": {
+                                "type": "variable",
+                                "value": "72"
+                              },
+                              "valueB": {
+                                "type": "number",
+                                "value": 1
+                              }
+                            }
+                          },
+                          "__collapseElse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SWITCH",
+                              "args": {
+                                "variable": "30",
+                                "choices": 7,
+                                "__collapseCase0": false,
+                                "__collapseCase1": false,
+                                "__collapseCase2": false,
+                                "__collapseCase3": false,
+                                "__collapseCase4": false,
+                                "__collapseCase5": false,
+                                "__collapseCase6": false,
+                                "__collapseCase7": false,
+                                "__collapseCase8": false,
+                                "__collapseCase9": false,
+                                "__collapseCase10": false,
+                                "__collapseCase11": false,
+                                "__collapseCase12": false,
+                                "__collapseCase13": false,
+                                "__collapseCase14": false,
+                                "__collapseCase15": false,
+                                "__collapseElse": false,
+                                "value0": {
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                "value1": {
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                "value2": {
+                                  "type": "number",
+                                  "value": 2
+                                },
+                                "value3": {
+                                  "type": "number",
+                                  "value": 3
+                                },
+                                "value4": {
+                                  "type": "number",
+                                  "value": 4
+                                },
+                                "value5": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true0": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "49"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "path is empty then set the path to pearlite and increment the pos"
+                                          },
+                                          "id": "c6804cec-c173-4ebd-8159-154b0aa53ab3"
+                                        },
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "30"
+                                          },
+                                          "id": "acff388f-292a-4193-a67b-fe1635a43d1c"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "49",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 3
+                                            }
+                                          },
+                                          "id": "6072a8f4-70ca-43a7-8d02-f24ea58efe79"
+                                        },
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                            "priority": "medium",
+                                            "pitch": 4,
+                                            "frequency": 200,
+                                            "duration": 0.5,
+                                            "wait": true,
+                                            "effect": 0,
+                                            "__collapse": true
+                                          },
+                                          "id": "6b42ddf8-e011-4eb5-9272-de3ea9b56810"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "f1368f3c-fe0a-4ad9-a61d-0c335ae0754c"
+                                  }
+                                ],
+                                "true1": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "52"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "path is empty then set the path to pearlite and increment the pos"
+                                          },
+                                          "id": "a517b848-96e3-4544-9f43-2bd34daf8d08"
+                                        },
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "30"
+                                          },
+                                          "id": "fcd4b678-1e64-4540-8d5c-42faf6bdc635"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "52",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 3
+                                            }
+                                          },
+                                          "id": "8ce37240-d810-4304-8931-65ee3db0945b"
+                                        },
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "reset the old room"
+                                          },
+                                          "id": "5916e174-0a0c-4888-aefb-b260e6bedc6b"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "49",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 0
+                                            }
+                                          },
+                                          "id": "a2dcc683-03b1-4f7e-a724-a38e1885de34"
+                                        },
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                            "priority": "medium",
+                                            "pitch": 4,
+                                            "frequency": 200,
+                                            "duration": 0.5,
+                                            "wait": true,
+                                            "effect": 0
+                                          },
+                                          "id": "882a361f-c839-4b42-9505-272c8910a753"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "33024c9c-cedc-41d4-8430-099514db681e"
+                                  }
+                                ],
+                                "true2": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "46"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "path is empty then set the path to pearlite and increment the pos"
+                                          },
+                                          "id": "97c08224-ff6e-4e62-adb8-29bbc757b636"
+                                        },
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "30"
+                                          },
+                                          "id": "a21cb850-8dbf-482c-b3b1-fd07888addcd"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "46",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 3
+                                            }
+                                          },
+                                          "id": "1b202438-db45-4217-bee3-9001a6814e53"
+                                        },
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "reset the old room"
+                                          },
+                                          "id": "7af3adda-f0a8-4a68-900b-c6411f23f5be"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "52",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 0
+                                            }
+                                          },
+                                          "id": "873670f6-88a9-48cc-a5b4-82bad36765e8"
+                                        },
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                            "priority": "medium",
+                                            "pitch": 4,
+                                            "frequency": 200,
+                                            "duration": 0.5,
+                                            "wait": true,
+                                            "effect": 0
+                                          },
+                                          "id": "b3684706-20ba-46cd-94eb-69f81ddd0da6"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "11eca156-09a8-4174-862f-9057fdf3cfb3"
+                                  }
+                                ],
+                                "true3": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "51"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "path is empty then set the path to pearlite and increment the pos"
+                                          },
+                                          "id": "45a3492d-d29d-43f1-a257-1a90bf678dd4"
+                                        },
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "30"
+                                          },
+                                          "id": "b6744087-58c8-4b9b-9bbd-f6eba3bcc3c5"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "51",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 3
+                                            }
+                                          },
+                                          "id": "4cac1417-0f94-4868-8ac1-b96b31981695"
+                                        },
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "reset the old room"
+                                          },
+                                          "id": "56e5c0fd-25c6-44b3-b38d-6232a4a17b9c"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "46",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 0
+                                            }
+                                          },
+                                          "id": "88d9b6fc-a775-4c52-a43c-8ca0fd33b855"
+                                        },
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                            "priority": "medium",
+                                            "pitch": 4,
+                                            "frequency": 200,
+                                            "duration": 0.5,
+                                            "wait": true,
+                                            "effect": 0
+                                          },
+                                          "id": "df07a9e6-7a4b-4e8b-a915-160353b59f09"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "10ca09c5-755f-49da-9097-f527c0e1e647"
+                                  }
+                                ],
+                                "true4": [
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "30"
+                                    },
+                                    "id": "5d99f095-afec-42e8-a04c-59c93b3ec550"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0,
+                                      "__collapse": true
+                                    },
+                                    "id": "5bb7ee89-70a9-4bd6-82e6-f7011b5b766e"
+                                  }
+                                ],
+                                "true5": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "73"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "path is empty then set the path to pearlite and increment the pos"
+                                          },
+                                          "id": "4b82a0ef-a9e7-458a-8fa9-1a3dcf7e03c2"
+                                        },
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "30"
+                                          },
+                                          "id": "23fca4d6-3b71-4d3b-8f5f-664fde9c3ba3"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "73",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 3
+                                            }
+                                          },
+                                          "id": "3b7d9ad0-5d33-43eb-aad6-5dac41b87b5c"
+                                        },
+                                        {
+                                          "command": "EVENT_COMMENT",
+                                          "args": {
+                                            "text": "reset the old room"
+                                          },
+                                          "id": "2429e7c9-5989-4fdb-a28b-361315b0e154"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "51",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 0
+                                            }
+                                          },
+                                          "id": "ea093e75-7930-4d4d-9c45-e78cf597b4ce"
+                                        },
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "d20dd660-c963-4a17-96f7-48fcc2db32fd",
+                                            "priority": "medium",
+                                            "pitch": 4,
+                                            "frequency": 200,
+                                            "duration": 0.5,
+                                            "wait": true,
+                                            "effect": 0
+                                          },
+                                          "id": "5d745038-2d4d-4246-a88a-99b558cfcc46"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "195a4bba-40e4-422c-bea7-0c141562dd61"
+                                  }
+                                ],
+                                "true6": [
+                                  {
+                                    "command": "EVENT_TIMER_DISABLE",
+                                    "args": {
+                                      "timer": 1
+                                    },
+                                    "id": "5299e420-47f7-4fc5-8f12-a26c6c6c0cbb"
+                                  },
+                                  {
+                                    "command": "EVENT_SWITCH_SCENE",
+                                    "args": {
+                                      "sceneId": "bd59b987-3c12-401c-99e4-2fe3433037b5",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 0
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 0
+                                      },
+                                      "direction": "",
+                                      "fadeSpeed": "2",
+                                      "__collapse": true
+                                    },
+                                    "id": "22502ed0-0a6f-4517-8e92-0dcba161a401"
+                                  }
+                                ],
+                                "true7": [],
+                                "true8": [],
+                                "true9": [],
+                                "true10": [],
+                                "true11": [],
+                                "true12": [],
+                                "true13": [],
+                                "true14": [],
+                                "true15": [],
+                                "false": [
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "30"
+                                    },
+                                    "id": "b7d28b93-ee47-4777-ada1-38b56a83da66"
+                                  }
+                                ]
+                              },
+                              "id": "d388bd62-ebc1-4ac3-abac-ce7db943868b"
+                            }
+                          ],
+                          "false": [
+                            {
+                              "command": "EVENT_GROUP",
+                              "args": {
+                                "__label": "for demo only",
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_SWITCH",
+                                    "args": {
+                                      "variable": "30",
+                                      "choices": 7,
+                                      "__collapseCase0": false,
+                                      "__collapseCase1": false,
+                                      "__collapseCase2": false,
+                                      "__collapseCase3": false,
+                                      "__collapseCase4": false,
+                                      "__collapseCase5": false,
+                                      "__collapseCase6": false,
+                                      "__collapseCase7": false,
+                                      "__collapseCase8": false,
+                                      "__collapseCase9": false,
+                                      "__collapseCase10": false,
+                                      "__collapseCase11": false,
+                                      "__collapseCase12": false,
+                                      "__collapseCase13": false,
+                                      "__collapseCase14": false,
+                                      "__collapseCase15": false,
+                                      "__collapseElse": false,
+                                      "value0": {
+                                        "type": "number",
+                                        "value": 0
+                                      },
+                                      "value1": {
+                                        "type": "number",
+                                        "value": 1
+                                      },
+                                      "value2": {
+                                        "type": "number",
+                                        "value": 2
+                                      },
+                                      "value3": {
+                                        "type": "number",
+                                        "value": 3
+                                      },
+                                      "value4": {
+                                        "type": "number",
+                                        "value": 4
+                                      },
+                                      "value5": {
+                                        "type": "number",
+                                        "value": 5
+                                      },
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true0": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "49"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "path is empty then set the path to pearlite and increment the pos"
+                                                },
+                                                "id": "3505c616-25f2-47a5-abae-eb961eb17dd7"
+                                              },
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "30"
+                                                },
+                                                "id": "c8662b78-dfe5-48d2-9716-7d4494ceaa0b"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "49",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 3
+                                                  }
+                                                },
+                                                "id": "443c738a-ad3d-450e-a10b-b93ab4679026"
+                                              },
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                                  "priority": "medium",
+                                                  "pitch": 4,
+                                                  "frequency": 200,
+                                                  "duration": 0.5,
+                                                  "wait": true,
+                                                  "effect": 0
+                                                },
+                                                "id": "eccc81b0-c108-4662-b812-c332d7a46a8a"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "5a194443-4bfb-4248-8c29-1246df246c6e"
+                                        }
+                                      ],
+                                      "true1": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "52"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "path is empty then set the path to pearlite and increment the pos"
+                                                },
+                                                "id": "bc4539cd-1acb-4a87-a7c6-d2764a490b5c"
+                                              },
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "30"
+                                                },
+                                                "id": "428bcbda-ebf2-4258-8590-7ae064d2eb9c"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "52",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 3
+                                                  }
+                                                },
+                                                "id": "4230a00d-c016-4a42-8e5c-af9fc8aa5d8c"
+                                              },
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "reset the old room"
+                                                },
+                                                "id": "303a1b02-3520-4579-ab95-52cc081e7026"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "49",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 0
+                                                  }
+                                                },
+                                                "id": "217dadcc-13d7-4fde-bc91-bb838341c3fc"
+                                              },
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                                  "priority": "medium",
+                                                  "pitch": 4,
+                                                  "frequency": 200,
+                                                  "duration": 0.5,
+                                                  "wait": true,
+                                                  "effect": 0
+                                                },
+                                                "id": "06964fc2-2853-49b9-8e4b-400ff7bd3f48"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "c2fd899a-f556-4cce-a81f-551fe4591639"
+                                        }
+                                      ],
+                                      "true2": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "46"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "path is empty then set the path to pearlite and increment the pos"
+                                                },
+                                                "id": "f3096a1b-5cce-494a-b0c9-7d41af73e14d"
+                                              },
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "30"
+                                                },
+                                                "id": "84da0d0c-0d6a-47a1-a35a-1fd46d7e8046"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "46",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 3
+                                                  }
+                                                },
+                                                "id": "11273669-dd1a-4fbc-8585-80a392800dd3"
+                                              },
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "reset the old room"
+                                                },
+                                                "id": "026a41b9-6835-4f13-88d6-672e422252b6"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "52",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 0
+                                                  }
+                                                },
+                                                "id": "d8a39880-e729-413f-9dc4-95c4a52d1157"
+                                              },
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                                  "priority": "medium",
+                                                  "pitch": 4,
+                                                  "frequency": 200,
+                                                  "duration": 0.5,
+                                                  "wait": true,
+                                                  "effect": 0
+                                                },
+                                                "id": "c2c08820-400a-426d-8f7f-f24f1704ca37"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "66c574e4-1d90-4d0f-9193-2f351f8e369d"
+                                        }
+                                      ],
+                                      "true3": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "51"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "path is empty then set the path to pearlite and increment the pos"
+                                                },
+                                                "id": "bfd215a6-fce9-47d4-b34b-36e50d1f0167"
+                                              },
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "30"
+                                                },
+                                                "id": "b4d6e885-3ae4-4a4b-8a36-eedfc1ca4fb8"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "51",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 3
+                                                  }
+                                                },
+                                                "id": "45ee534b-ba55-4aea-a9f9-112e6f2eb80e"
+                                              },
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "reset the old room"
+                                                },
+                                                "id": "8a4e31a9-bfce-4d0a-96f8-4289257e3f2f"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "46",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 0
+                                                  }
+                                                },
+                                                "id": "bf0ff08d-decf-4526-8ecf-2d98627a7fa2"
+                                              },
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                                  "priority": "medium",
+                                                  "pitch": 4,
+                                                  "frequency": 200,
+                                                  "duration": 0.5,
+                                                  "wait": true,
+                                                  "effect": 0
+                                                },
+                                                "id": "9a82b08f-94e1-46f3-858e-f350a2f66fcf"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "78d1ac21-c75c-4ef4-8a2d-704c3b515b96"
+                                        }
+                                      ],
+                                      "true4": [
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "30"
+                                          },
+                                          "id": "79f69eed-f579-42f7-8bdd-baeffdebf859"
+                                        },
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                            "priority": "medium",
+                                            "pitch": 4,
+                                            "frequency": 200,
+                                            "duration": 0.5,
+                                            "wait": true,
+                                            "effect": 0
+                                          },
+                                          "id": "e7028b79-7f29-462e-aee0-e28e969c022f"
+                                        }
+                                      ],
+                                      "true5": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "73"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "path is empty then set the path to pearlite and increment the pos"
+                                                },
+                                                "id": "30f7a837-608e-4f46-a600-5d48953f6ef7"
+                                              },
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "30"
+                                                },
+                                                "id": "bea0c663-4767-4649-8d96-559c8405f80e"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "73",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 3
+                                                  }
+                                                },
+                                                "id": "70f7d0cc-c8be-4973-81df-c4c2ed07f3f3"
+                                              },
+                                              {
+                                                "command": "EVENT_COMMENT",
+                                                "args": {
+                                                  "text": "reset the old room"
+                                                },
+                                                "id": "c173beee-447f-4006-afe3-f21664a05acd"
+                                              },
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "51",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 0
+                                                  }
+                                                },
+                                                "id": "1f39744e-67e9-449d-98e4-f50f087c508d"
+                                              },
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "d20dd660-c963-4a17-96f7-48fcc2db32fd",
+                                                  "priority": "medium",
+                                                  "pitch": 4,
+                                                  "frequency": 200,
+                                                  "duration": 0.5,
+                                                  "wait": true,
+                                                  "effect": 0
+                                                },
+                                                "id": "784940e8-1f13-417d-b823-d10120d03ffb"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "571aa367-8c63-44a8-944d-05d9a0f04366"
+                                        }
+                                      ],
+                                      "true6": [
+                                        {
+                                          "command": "EVENT_TIMER_DISABLE",
+                                          "args": {
+                                            "timer": 1
+                                          },
+                                          "id": "23beae2f-bdfc-4e78-806a-5a9b225a04c0"
+                                        },
+                                        {
+                                          "command": "EVENT_SWITCH_SCENE",
+                                          "args": {
+                                            "sceneId": "bd59b987-3c12-401c-99e4-2fe3433037b5",
+                                            "x": {
+                                              "type": "number",
+                                              "value": 0
+                                            },
+                                            "y": {
+                                              "type": "number",
+                                              "value": 0
+                                            },
+                                            "direction": "",
+                                            "fadeSpeed": "2",
+                                            "__collapse": true
+                                          },
+                                          "id": "e56c84b8-a947-4120-96ea-b61dcf45bc04"
+                                        }
+                                      ],
+                                      "true7": [],
+                                      "true8": [],
+                                      "true9": [],
+                                      "true10": [],
+                                      "true11": [],
+                                      "true12": [],
+                                      "true13": [],
+                                      "true14": [],
+                                      "true15": [],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "30"
+                                          },
+                                          "id": "43f4629b-070e-488c-a123-885f814cb85a"
+                                        }
+                                      ]
+                                    },
+                                    "id": "8d9e0282-379f-4b36-91cf-ae2b770cde4a"
+                                  }
+                                ]
+                              },
+                              "id": "9408ae65-4d06-4043-925c-cb71fb5e0d8b"
+                            }
+                          ]
+                        },
+                        "id": "8566ef92-35df-4bd0-8b65-21aa24b7f78a"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "ad4704e8-6251-4d08-9d48-9098c2ce3d61"
+                }
+              ],
+              "false": []
+            },
+            "id": "29a0cc5d-a44f-48aa-b5f1-cb09202786ce"
+          }
+        ],
+        "true2": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "cameraman movement"
+            },
+            "id": "82566a44-6da4-40a4-b49c-b624649276e4"
+          }
+        ],
+        "true3": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "fog movement"
+            },
+            "id": "d8bb777d-3717-4a4c-9a8e-35899843fe65"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "35"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "56",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 100
+                      }
+                    },
+                    "__collapse": true
+                  },
+                  "id": "2e15c31e-facf-4b92-8467-953454019ceb"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "lte",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "56"
+                      },
+                      "valueB": {
+                        "type": "variable",
+                        "value": "37"
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+                        },
+                        "id": "8b32affb-82c5-4f73-b8d1-de6157431623"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "36",
+                          "value": {
+                            "type": "mod",
+                            "valueA": {
+                              "type": "add",
+                              "valueA": {
+                                "type": "variable",
+                                "value": "36"
+                              },
+                              "valueB": {
+                                "type": "number",
+                                "value": 1
+                              }
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 14
+                            }
+                          },
+                          "__collapse": false
+                        },
+                        "id": "70125179-bbe0-4260-b291-213a2f4ed427"
+                      },
+                      {
+                        "command": "EVENT_SOUND_PLAY_EFFECT",
+                        "args": {
+                          "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                          "priority": "medium",
+                          "pitch": 4,
+                          "frequency": 200,
+                          "duration": 0.5,
+                          "wait": true,
+                          "effect": 0,
+                          "__collapse": true
+                        },
+                        "id": "60509cf9-aafb-403c-ab99-936bc8788ae8"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "e684a188-9c8e-4092-8620-c02882375f25"
+                }
+              ],
+              "false": []
+            },
+            "id": "d0eef03a-85f4-42bb-88ec-9cdc89a126b5"
+          }
+        ],
+        "true4": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "feryil movement"
+            },
+            "id": "117f2628-312c-45cb-837d-16daa31b218d"
+          }
+        ],
+        "true5": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "pearlite movement"
+            },
+            "id": "a89a47b8-f472-49ff-a8fd-cb3a0eb81dc1"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "23"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "56",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 100
+                      }
+                    }
+                  },
+                  "id": "441dcbe7-6e32-4890-80a7-38ab8c1acf70"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "lte",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "56"
+                      },
+                      "valueB": {
+                        "type": "variable",
+                        "value": "25"
+                      }
+                    },
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                        },
+                        "id": "150da7b6-7ca4-467c-8c2b-c782a6406a08"
+                      },
+                      {
+                        "command": "EVENT_SWITCH",
+                        "args": {
+                          "variable": "24",
+                          "choices": 7,
+                          "__collapseCase0": false,
+                          "__collapseCase1": false,
+                          "__collapseCase2": false,
+                          "__collapseCase3": false,
+                          "__collapseCase4": false,
+                          "__collapseCase5": false,
+                          "__collapseCase6": false,
+                          "__collapseCase7": false,
+                          "__collapseCase8": false,
+                          "__collapseCase9": false,
+                          "__collapseCase10": false,
+                          "__collapseCase11": false,
+                          "__collapseCase12": false,
+                          "__collapseCase13": false,
+                          "__collapseCase14": false,
+                          "__collapseCase15": false,
+                          "__collapseElse": false,
+                          "value0": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "value1": {
+                            "type": "number",
+                            "value": 1
+                          },
+                          "value2": {
+                            "type": "number",
+                            "value": 2
+                          },
+                          "value3": {
+                            "type": "number",
+                            "value": 3
+                          },
+                          "value4": {
+                            "type": "number",
+                            "value": 4
+                          },
+                          "value5": {
+                            "type": "number",
+                            "value": 5
+                          }
+                        },
+                        "children": {
+                          "true0": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "49"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "b2ef51dd-de1b-4f59-b58d-50d1caebb370"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "24"
+                                    },
+                                    "id": "9efe5fe8-665a-4481-8e79-abd3b55004df"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "49",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "54b697d4-7f89-4ce1-8ed5-5d34e1e9aab0"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0
+                                    },
+                                    "id": "267606f9-850e-49bd-abcb-2c15ac04f976"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "d30889dd-cee0-4054-8d30-67f59c1d7fca"
+                            }
+                          ],
+                          "true1": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "47"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "6c919e40-6c06-4a5c-973b-2ff322ccf501"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "24"
+                                    },
+                                    "id": "7e1c2a23-bc7f-4fd2-b1ae-391e6feabea0"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "47",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "1f52ca1c-ec56-4be4-b2a1-b42d880ba984"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "a22f9675-f890-4d9f-98d3-ef0969663254"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "49",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "0287e06f-c84f-4832-a90a-910deb73e349"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0
+                                    },
+                                    "id": "7590e362-1aa4-4716-a2d0-8d08489d8099"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "89d3494d-1cd5-4adb-908d-5f2109d58ae1"
+                            }
+                          ],
+                          "true2": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "46"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "f4ed1e54-1495-474f-b60d-772d7cf0f920"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "24"
+                                    },
+                                    "id": "2a9cb1c4-6fdf-4d41-a269-fddb71478c53"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "46",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "79aea7f7-fb49-4cd6-9fb9-213c42327fec"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "75385fc2-ef84-4fee-984e-1c6072c74a4e"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "47",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "3afb8901-b2ae-43b9-80f5-f4b622bc3953"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0
+                                    },
+                                    "id": "866d2019-5dfa-4f2b-b9ed-50b8719a42a3"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "2dfe01b9-9e03-44c4-9774-9971c94099f8"
+                            }
+                          ],
+                          "true3": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "44"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "d67ab9cb-416e-4d55-8e8e-77839ea4f26e"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "24"
+                                    },
+                                    "id": "b3f7764c-a334-4c2e-a249-f71cde768927"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "44",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "d3825c53-2a5c-4175-8cfb-60fa27e9e1e5"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "4971fe2a-4a54-4546-989e-469263e5985a"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "46",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "7829fa3b-c54c-46c3-818d-72d4240559e7"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0
+                                    },
+                                    "id": "8a506069-b730-4d16-9216-9eac583aedc6"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "ebce84fc-5aef-4cbc-a528-b7726fbce4ce"
+                            }
+                          ],
+                          "true4": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "42"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "c59d33f4-8da0-4bf1-8c62-8d80361a9bbd"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "24"
+                                    },
+                                    "id": "842a76eb-2187-46ba-86ab-d709f45e5e48"
+                                  },
+                                  {
+                                    "command": "EVENT_CALL_CUSTOM_EVENT",
+                                    "args": {
+                                      "customEventId": "0718bf5c-453a-4106-8320-7bafb4ec3375",
+                                      "$variable[V0]$": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "cd7909f2-02e9-43a4-b282-f61d7dcf37b7"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "42",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "db855304-49cd-4803-94b3-e713e4545589"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "ee54d51c-de45-4b0b-a730-f763c3847e3a"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "44",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "8a1c4dc5-2206-4087-aa35-7f5fcdc869b9"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0
+                                    },
+                                    "id": "b1b0ea96-4173-4c3b-9afc-6477714b55b9"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "6a74ec49-00b7-4b4c-aa89-64964b733904"
+                            }
+                          ],
+                          "true5": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "41"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "path is empty then set the path to pearlite and increment the pos"
+                                    },
+                                    "id": "23f99488-27dd-4912-9c2c-7fbfe0c38210"
+                                  },
+                                  {
+                                    "command": "EVENT_INC_VALUE",
+                                    "args": {
+                                      "variable": "24"
+                                    },
+                                    "id": "3818e376-fe81-4be4-b576-fdafa6e2dc9d"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "41",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "9f986ffe-ed67-4ed7-8bba-a58845725e08"
+                                  },
+                                  {
+                                    "command": "EVENT_COMMENT",
+                                    "args": {
+                                      "text": "reset the old room"
+                                    },
+                                    "id": "b4b42662-080c-40a2-9479-c3d3c844653d"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "42",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 0
+                                      }
+                                    },
+                                    "id": "ea65ffee-825b-4a69-b481-ecc48998ea9c"
+                                  },
+                                  {
+                                    "command": "EVENT_SOUND_PLAY_EFFECT",
+                                    "args": {
+                                      "type": "d20dd660-c963-4a17-96f7-48fcc2db32fd",
+                                      "priority": "medium",
+                                      "pitch": 4,
+                                      "frequency": 200,
+                                      "duration": 0.5,
+                                      "wait": true,
+                                      "effect": 0
+                                    },
+                                    "id": "0772760e-f5d8-4e02-93c2-e3af5a847d0f"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "ada9bf42-aa35-4fcf-8d22-039986c64650"
+                            }
+                          ],
+                          "true6": [
+                            {
+                              "command": "EVENT_TIMER_DISABLE",
+                              "args": {
+                                "timer": 1
+                              },
+                              "id": "87ecb71a-8eef-4540-b07b-7bfa1c2b4f34"
+                            },
+                            {
+                              "command": "EVENT_SWITCH_SCENE",
+                              "args": {
+                                "sceneId": "bd59b987-3c12-401c-99e4-2fe3433037b5",
+                                "x": {
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                "y": {
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                "direction": "",
+                                "fadeSpeed": "2",
+                                "__collapse": true
+                              },
+                              "id": "403c6133-f70d-43e2-aee2-fe6a4e7fb565"
+                            }
+                          ],
+                          "true7": [],
+                          "true8": [],
+                          "true9": [],
+                          "true10": [],
+                          "true11": [],
+                          "true12": [],
+                          "true13": [],
+                          "true14": [],
+                          "true15": [],
+                          "false": [
+                            {
+                              "command": "EVENT_INC_VALUE",
+                              "args": {
+                                "variable": "24"
+                              },
+                              "id": "11ec50a5-1794-43fe-92ed-3d0607e6a470"
+                            }
+                          ]
+                        },
+                        "id": "8eb584e3-f5e4-4ae9-9247-d7504812abfa"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "a140eecf-3e71-4c37-ac8e-5f7d3ebfe4d1"
+                }
+              ],
+              "false": []
+            },
+            "id": "c617949c-5e9f-477f-9ee0-ddb3ea9206f6"
+          }
+        ],
+        "true6": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "35"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "56",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 100
+                      }
+                    }
+                  },
+                  "id": "3ca12cbf-0d5a-4a99-b4d7-609878471ce2"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "lte",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "56"
+                      },
+                      "valueB": {
+                        "type": "variable",
+                        "value": "37"
+                      }
+                    },
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+                        },
+                        "id": "5db17c16-9928-43a1-9a5f-943ad3686cc0"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "36",
+                          "value": {
+                            "type": "mod",
+                            "valueA": {
+                              "type": "add",
+                              "valueA": {
+                                "type": "variable",
+                                "value": "36"
+                              },
+                              "valueB": {
+                                "type": "number",
+                                "value": 1
+                              }
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 14
+                            }
+                          }
+                        },
+                        "id": "cb530df9-0206-4951-acb3-9760a7fa7b71"
+                      },
+                      {
+                        "command": "EVENT_SOUND_PLAY_EFFECT",
+                        "args": {
+                          "type": "cd59c6b3-ecd8-4b28-98f4-8223526e4c0d",
+                          "priority": "medium",
+                          "pitch": 4,
+                          "frequency": 200,
+                          "duration": 0.5,
+                          "wait": true,
+                          "effect": 0
+                        },
+                        "id": "09ec6e89-7a42-42f0-9f83-e7293c11656b"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "e050a07e-f3bd-47fb-aaaa-e6a91c0d4555"
+                }
+              ],
+              "false": []
+            },
+            "id": "40a3e4f1-8268-4e5f-aa58-70d645824042"
+          }
+        ],
+        "true7": [],
+        "true8": [],
+        "true9": [
+          {
+            "command": "EVENT_COMMENT",
+            "args": {
+              "text": "pearlite movement"
+            },
+            "id": "21ad5f71-d109-41c3-b3cd-6dd86175c0d3"
+          }
+        ],
+        "true10": [],
+        "true11": [],
+        "true12": [],
+        "true13": [],
+        "true14": [],
+        "true15": [],
+        "false": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "temp test"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "first generate a random number between 1 and 100\nif less than the difficulty check if the next path is open and if so move to the next section and update the variables"
+                  },
+                  "id": "2adc0c67-a2d2-4a2b-ae83-9644555be5e7"
+                }
+              ]
+            },
+            "id": "4cbd7270-a9a8-4cfa-9cdf-bfc49b685b0b"
+          }
+        ]
+      },
+      "id": "ca9e90b6-7837-44bd-b13f-ac97f54802e3"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "gte",
+                "valueA": {
+                  "type": "variable",
+                  "value": "55"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "55",
+                    "value": {
+                      "type": "mod",
+                      "valueA": {
+                        "type": "add",
+                        "valueA": {
+                          "type": "variable",
+                          "value": "55"
+                        },
+                        "valueB": {
+                          "type": "number",
+                          "value": 1
+                        }
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 8
+                      }
+                    }
+                  },
+                  "id": "8230009f-84d0-4fae-bcd3-eb5236cea01e"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "55"
+                  },
+                  "id": "4d073348-4b20-4ecc-ba14-6227c1d9a983"
+                }
+              ]
+            },
+            "id": "a3119387-3f14-430c-a829-2df47dd88c6c"
+          }
+        ]
+      },
+      "id": "150e9939-e13c-4251-9744-21191fd40aaf"
+    }
+  ]
+}

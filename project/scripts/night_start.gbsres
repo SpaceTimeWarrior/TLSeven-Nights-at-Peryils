@@ -1,0 +1,2182 @@
+{
+  "_resourceType": "script",
+  "id": "ff2ce742-bfe1-4254-80aa-58395b55242d",
+  "name": "night start",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_5",
+  "script": [
+    {
+      "command": "EVENT_GROUP",
+      "args": {
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "7",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            "id": "810debc1-d77e-49a4-9244-e44f6b9cb6aa"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "6",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "913fac51-6ca2-4677-a8e1-404cba35851c"
+          }
+        ]
+      },
+      "id": "d5fb1a4d-a699-4683-a278-036e4885dd5d"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "41",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "2797df4f-4779-46e9-b1b9-40d993f7db83"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "42",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "12ba3b52-86bc-4281-8c11-40d28be2b189"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "43",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "62fcdb2d-dc06-4e47-b6ec-de47deda2954"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "44",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "2616de2a-ac3f-4bab-b7c1-491625134766"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "45",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "6809c695-3397-47e2-a9a3-9fe988e5e9e4"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "46",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "334feceb-5349-4f4c-b91d-52342d8f985d"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "47",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "e2f67d50-78dd-493c-8304-7b48c23c2ef1"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "59eb7f3b-f9d6-4684-9d25-7c8955a951f0"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "49",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "34d65688-509c-4c13-b850-bddf3f4535a8"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "50",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "c3413e16-135c-46ba-9a6c-56b05a71cfed"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "51",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "ec0a25a9-fba7-4095-8139-65b734a20868"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "52",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "d5b5a45e-b2b5-4136-bad8-831b677740a2"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "53",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "c6b2a000-57c5-46f1-9c39-8c69879a7bf5"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "54",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "e1789e13-9ee6-44c5-aac2-8e65d1b655e8"
+          }
+        ]
+      },
+      "id": "50a39869-a8b0-4a39-830f-649487ddf822"
+    },
+    {
+      "command": "EVENT_SWITCH",
+      "args": {
+        "variable": "8",
+        "choices": 7,
+        "__collapseCase0": true,
+        "__collapseCase1": false,
+        "__collapseCase2": false,
+        "__collapseCase3": false,
+        "__collapseCase4": false,
+        "__collapseCase5": false,
+        "__collapseCase6": false,
+        "__collapseCase7": false,
+        "__collapseCase8": false,
+        "__collapseCase9": false,
+        "__collapseCase10": false,
+        "__collapseCase11": false,
+        "__collapseCase12": false,
+        "__collapseCase13": false,
+        "__collapseCase14": false,
+        "__collapseCase15": false,
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true0": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "b00d8d77-4069-4603-ac0a-61174aa9fe8e"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "4ed43656-0dec-4c19-87ef-0d13eea3cd99"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "d9904b69-2632-42e7-8fe3-b919274a48d4"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "de4469d7-fcfd-44f4-93d9-d8eb1795912c"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "5d302d57-b794-45ed-a7e3-e6f93980dde1"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "c2ba8088-20bc-4a83-8c69-7f26d28da1b9"
+                }
+              ]
+            },
+            "id": "96b7bd61-da22-4681-8a76-ad201d3992f2"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "329897ad-1277-49c3-9e38-fbe72c0fc4d2"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "a3ae7af3-e877-4567-ba1c-ae25a40b5c28"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "39b5f8dc-9707-4be5-9a3b-0fa5da10e5dd"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "405ca490-e03e-43ea-a404-1efe01945ea2"
+                }
+              ]
+            },
+            "id": "0c4ccec2-001d-4766-a5f6-c7a4fe1a784b"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 10
+                    }
+                  },
+                  "id": "e7940987-3943-493a-a47c-84f21f0e458a"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 10
+                    }
+                  },
+                  "id": "50bfd56a-d142-4fe4-b406-921da70ddc86"
+                }
+              ]
+            },
+            "id": "85301bed-3d6e-436c-b8d6-b6970a8a6d74"
+          }
+        ],
+        "true1": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "8f5ffac9-a294-4355-b685-d674d6097a8d"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "98a8b483-c419-4b1a-b328-4f287c9e4542"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "ca965d02-39c2-4baf-9374-88e45782c231"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "5f1b2efa-c03d-49a3-a005-05dfd66aacaf"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "5c1f9e3c-f5fe-4eef-8c01-1a6a20707d53"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "76a1f7bf-0791-4d8c-adcc-b0906564b251"
+                }
+              ]
+            },
+            "id": "5c78d198-c3c0-4b33-96fe-110ad82515d0"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "ff398d95-ca3e-4058-8bfc-a4cc27a343fb"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "23501a77-5436-4131-bc5b-2a4f6c3266ef"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "93279c84-e66b-492f-b2a3-eeb6729a2f17"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "a8c70470-a8a3-4353-ba0c-36891bf44a4c"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "cameraman path\n1-12 random room check"
+                  },
+                  "id": "f104aebf-0298-4d71-9c29-3b674d1a7e04"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "82482f4c-100e-45ea-9ab1-9b404a5d9603"
+                }
+              ]
+            },
+            "id": "ce3fa822-c94c-45d2-a2ab-0b9d8b871216"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 10
+                    }
+                  },
+                  "id": "a4046cfe-b077-4b13-a9d2-79259f2e3c6b"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 20
+                    }
+                  },
+                  "id": "02eb817a-33ec-4304-9fa6-9d369bd9ae71"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 33
+                    }
+                  },
+                  "id": "c9994027-f620-4cf3-8d83-6a9682729f23"
+                }
+              ]
+            },
+            "id": "7cea50cd-033e-4429-8eb5-b22e2bb26860"
+          }
+        ],
+        "true2": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "f2babf56-befe-4c90-b29c-0ebc3a86cee3"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "98746afa-062c-42e9-8b9c-ed719fdb5229"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "70e9e9db-d518-4378-8af1-c134c3ecb5d4"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "4bf28d9f-a5b5-47de-ac43-61c7841d602d"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "ea189c09-9e5f-450b-94d0-652130a02983"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "507bd263-4167-41ef-86e5-48b36671a252"
+                }
+              ]
+            },
+            "id": "efeddf2a-de08-4a50-8f61-1b86660e9e7b"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "009b540b-ae13-4bd0-afea-2377ef5a602b"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "21826914-95dc-4a2a-87cf-3a7062f57058"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "f6279ba5-6930-46b8-9663-694d7ceb9728"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "b5c006b6-fe14-423b-b671-4edcf0487a91"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "jem path\nrooms 14->8 or 9->11->5\nif night 4 or later on first attack\n5->12->Data (on first damage will halve your income permanently for the run as well as locking nights 6 and 7)\notherwise update only every 2 updates\n5->10->you"
+                  },
+                  "id": "6dc4d53d-25f8-4c66-994f-65670a72e6d7"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "30",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "ea9b0092-df75-47c7-a909-455cab316317"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "cameraman path\n1-12 random room check"
+                  },
+                  "id": "871c1aaf-d470-4ac8-8319-31ebb8d29757"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "9ef1bd6f-1bbd-44ca-ac9e-0e4776634988"
+                }
+              ]
+            },
+            "id": "bbdf8d02-7692-4e7d-b591-65ae99e8fbe6"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 30
+                    }
+                  },
+                  "id": "a6e34b3b-f640-4e70-92a8-1c1f80fe6f68"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 30
+                    }
+                  },
+                  "id": "55e83a3d-6295-4584-a7f3-277cab82ae19"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 33
+                    }
+                  },
+                  "id": "acca17b8-6e6d-41d4-be27-879a420294c8"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "31",
+                    "value": {
+                      "type": "number",
+                      "value": 10
+                    }
+                  },
+                  "id": "1ed3d90a-b2bf-4634-bc75-d02d2b2a674b"
+                }
+              ]
+            },
+            "id": "8f392f23-c27b-4fe9-822e-7220f73dde53"
+          }
+        ],
+        "true3": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "5b7ba17a-74cd-417b-a9a1-761831d4c1e4"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "98365b10-2b73-4cdd-b8b9-a6c6fbab2d68"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "2a176b86-9029-49a6-9587-79d59c7c8cae"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "cf8127e6-52aa-47c9-a7be-7cb7357df536"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": false
+                  },
+                  "id": "49ce13bb-dcfa-429b-b2c4-f52c61c8119b"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "ea191e7d-ae75-46a7-a845-0f83cc9c32e5"
+                }
+              ]
+            },
+            "id": "b04ac8e7-7daa-4dcf-8729-22eaf44695c2"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "59f097de-aacd-4815-9691-b80c502fb4fd"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "f68d6c80-6232-4610-837e-c8e10e1bec69"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "9ae43c39-a5e8-410c-9475-fdf6bebe2014"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "d1f0c5d5-ec28-4dc0-88f5-8c94b9358216"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "jem path\nrooms 14->8 or 9->11->5\nif night 4 or later on first attack\n5->12->Data (on first damage will halve your income permanently for the run as well as locking nights 6 and 7)\notherwise update only every 2 updates\n5->10->you"
+                  },
+                  "id": "dcf12d8c-0f70-44ec-a6ce-abeb4f14b963"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "30",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "aee160d7-c6b8-4ce7-bc12-f27f2b9cdce2"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "cameraman path\n1-12 random room check"
+                  },
+                  "id": "a41de35a-32d3-4678-aed1-9e57baf8d3fb"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "850f7ed0-8f4a-4111-9bfb-2a9a3d8d276b"
+                },
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {},
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+                        },
+                        "id": "06f372f4-06d3-4b12-be56-48278a284263"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "36",
+                          "value": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "ad537f14-53a7-49e9-9e91-fe9590d1453b"
+                      }
+                    ]
+                  },
+                  "id": "8c7d0333-2019-4e1a-808d-f4cb7ef2437a"
+                }
+              ]
+            },
+            "id": "9b036b85-9e85-4e3e-abd7-5ebda9321996"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 50
+                    }
+                  },
+                  "id": "f4ba2baa-5e63-465d-8f80-4255cc25059c"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 50
+                    }
+                  },
+                  "id": "1bffa3c7-4e29-4779-8967-cd1e7429f5aa"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 33
+                    }
+                  },
+                  "id": "0c2451bb-8cff-4e87-8e57-b54d61869fb3"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "31",
+                    "value": {
+                      "type": "number",
+                      "value": 30
+                    }
+                  },
+                  "id": "c99f3ae3-81e5-4195-a7b5-4d7fcf107393"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "37",
+                    "value": {
+                      "type": "number",
+                      "value": 45
+                    }
+                  },
+                  "id": "5fc67ece-8964-4f2e-b8d0-aec3a141e7c2"
+                }
+              ]
+            },
+            "id": "04904692-008e-4987-88c1-29514be3ff65"
+          }
+        ],
+        "true4": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "f3b74fee-cb28-4b1b-a515-a44917c299ff"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "cf8ed813-d4d3-4e69-93af-d5cf9e95be5d"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "48c8ff3b-d049-4f44-b2ca-e94d4b6968e2"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "6089048c-f727-4381-8e95-63771c1d9c44"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "e1ba03fc-f091-49ae-a005-bcdd48a2414b"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "2779185d-71ed-4eac-a67f-fc5befac161d"
+                }
+              ]
+            },
+            "id": "41204455-9322-4ac5-9666-f3c528f30e49"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "f0c81275-b299-42af-a821-2c595a05061c"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "d97e9a7e-afcf-4894-aea4-6489bfa21470"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "45d4deb7-27f6-4cae-a6c4-760ddb545795"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "248a4c17-f7b6-48ee-8e2c-7a1804dae780"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "jem path\nrooms 14->8 or 9->11->5\nif night 4 or later on first attack\n5->12->Data (on first damage will halve your income permanently for the run as well as locking nights 6 and 7)\notherwise update only every 2 updates\n5->10->you"
+                  },
+                  "id": "97e8ecc7-63e1-41dd-81b3-9838a9b0e80b"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "30",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "8e0aa09b-36ae-446a-b117-b371708d44c6"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "cameraman path\n1-12 random room check"
+                  },
+                  "id": "b1434198-ee36-4a7e-b3d9-fcde66660095"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "233a3c94-61bd-471a-88bb-62cb04e13761"
+                },
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+                        },
+                        "id": "350e1a2d-13b7-421c-9947-101ce68db951"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "36",
+                          "value": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "44f8b038-f703-4eb1-8b0b-cec1ec59a0cf"
+                      }
+                    ]
+                  },
+                  "id": "f4466ccd-3c19-4660-b872-5454aa4a03c6"
+                }
+              ]
+            },
+            "id": "8ec302e3-e412-4da1-86f9-687c70a84a2a"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 80
+                    }
+                  },
+                  "id": "8f131fd8-b41d-48a1-8c14-4feae50512d4"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 80
+                    }
+                  },
+                  "id": "33b14e79-3f0a-48f9-bd5e-9c04658ac90a"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 66
+                    }
+                  },
+                  "id": "0f81a515-0a6f-476b-8d17-835d51e0d99a"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "31",
+                    "value": {
+                      "type": "number",
+                      "value": 60
+                    }
+                  },
+                  "id": "cddc4ca1-e6e5-4fef-a19c-2f0678a823c8"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "37",
+                    "value": {
+                      "type": "number",
+                      "value": 50
+                    }
+                  },
+                  "id": "5a9a3d43-7e71-4973-a881-e75daed074b7"
+                }
+              ]
+            },
+            "id": "aa987be9-10bf-48b9-b707-577d21896b5e"
+          }
+        ],
+        "true5": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "6a67cc4f-e539-456e-908c-a56286ae557f"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "1244e2c4-6c57-461b-b40d-8e621867a802"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "c59e513d-1065-4339-bba6-84fd362af87f"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "a7bcb28a-397f-4f7f-a6db-3649eac28278"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": false
+                  },
+                  "id": "573fe508-060e-4833-96a5-d43330a16a09"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "31e30a8d-32ca-4ee8-96a5-e0f5dabcb84b"
+                }
+              ]
+            },
+            "id": "3b09486f-3910-4102-b69b-b00c88c9c59c"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "26f7220a-f063-4c61-a1e2-666f3abcdf63"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "d61f4a21-2551-4b5c-81f5-88911c8bdb3e"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "bd33a2fc-1986-478e-a2bb-5d9315203d59"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "9e1f126c-b54d-4729-a445-b3612169a7f0"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "jem path\nrooms 14->8 or 9->11->5\nif night 4 or later on first attack\n5->12->Data (on first damage will halve your income permanently for the run as well as locking nights 6 and 7)\notherwise update only every 2 updates\n5->10->you"
+                  },
+                  "id": "ad6cd742-168e-4439-b58c-7d2fd77842d8"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "30",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "22e1aa82-65bb-4188-941e-cbcd7913c20b"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "cameraman path\n1-12 random room check"
+                  },
+                  "id": "56eeff39-106a-4a89-a5de-fd2b65e4c5e0"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "e0d0f732-5049-4077-8a96-7b79ec376bac"
+                },
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {},
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+                        },
+                        "id": "f0d03188-7359-4e5b-8ed0-103b2fb29eb6"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "36",
+                          "value": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "e5a053f0-c6cd-48af-9a97-1d286b9024dd"
+                      }
+                    ]
+                  },
+                  "id": "45af6fe8-80dd-4880-bf9b-54593b0568ca"
+                }
+              ]
+            },
+            "id": "7a07d037-0364-4392-baa2-3449dded4d3e"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "40",
+                    "value": {
+                      "type": "number",
+                      "value": 90
+                    }
+                  },
+                  "id": "78ee59cf-f9f2-4c5e-9cdd-5dd5d02afe00"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 50
+                    }
+                  },
+                  "id": "36e0e192-a701-41c5-86ea-a917a20fab08"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 50
+                    }
+                  },
+                  "id": "1b063038-3527-4be5-abdb-e570bad4d6b3"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 33
+                    }
+                  },
+                  "id": "c15397f8-eb4f-4a9d-ac50-533fecbbc5f3"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "31",
+                    "value": {
+                      "type": "number",
+                      "value": 60
+                    }
+                  },
+                  "id": "d5b708db-2849-45fd-9305-6d768ee2347d"
+                }
+              ]
+            },
+            "id": "48df9f07-ca55-48df-8fad-13e14f6d97e0"
+          }
+        ],
+        "true6": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "04309d70-ca5e-4b4d-9699-140d0216d310"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "18a27719-15f6-47ca-9507-91f2be175c72"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "1d0588d6-9832-4f1f-81c5-70f60a63ed27"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "1025d6d9-ef5d-4f40-b3a1-32cedf2e4257"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": false
+                  },
+                  "id": "38a34d0d-55b2-4a32-b637-bdfe7abcb0e7"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "2df7503d-1e51-4a65-905c-8222be79534b"
+                }
+              ]
+            },
+            "id": "a73a4985-c840-4039-9e79-2e8d59e11df6"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "861f4482-3ad2-4886-91fb-c80924b00b7d"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "6b8cc47e-85ea-401e-874d-d1d2fd1959bd"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "d5fbf522-2d14-4429-bbdc-c141c7074ec5"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "7af66bd5-f2c1-4930-89c0-a6f589588579"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "jem path\nrooms 14->8 or 9->11->5\nif night 4 or later on first attack\n5->12->Data (on first damage will halve your income permanently for the run as well as locking nights 6 and 7)\notherwise update only every 2 updates\n5->10->you"
+                  },
+                  "id": "64f8cf3e-250d-4276-bfbe-fe9be8f469b4"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "30",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "359daa9b-3451-4c57-a42f-19d8e7fa5af4"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "cameraman path\n1-12 random room check"
+                  },
+                  "id": "2d74812e-65de-4ccb-b5e6-e4a1e11a2681"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "397e2e9a-bcb2-4c3a-84ab-4839ece60770"
+                },
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {},
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "fog path\nrooms: 9->7->5->4->2->4->5->3->1->5->6->8->9\npaths: 1->2->3->4->5->6->7->8->9->10->11->12->13 "
+                        },
+                        "id": "3ad28ce4-a5bd-4d9b-8f63-10b82f525398"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "36",
+                          "value": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "b06bbcbe-e756-40b4-a6ba-776dfc0cecab"
+                      }
+                    ]
+                  },
+                  "id": "830c343e-930b-4e19-a818-f9713de83dc3"
+                }
+              ]
+            },
+            "id": "21a18bc5-d9d5-472a-8e31-33ce712acda8"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "40",
+                    "value": {
+                      "type": "number",
+                      "value": 90
+                    }
+                  },
+                  "id": "b5adc0da-88c6-42e3-8e0d-e3372fc66f7e"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 80
+                    }
+                  },
+                  "id": "4cd9449f-55bd-4cdf-80d5-21206dbf7d57"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 80
+                    }
+                  },
+                  "id": "07bc679a-0f61-4086-93fd-1b82e06e296c"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 80
+                    }
+                  },
+                  "id": "ead4036a-dc5b-439d-af2a-88570dc03622"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "31",
+                    "value": {
+                      "type": "number",
+                      "value": 80
+                    }
+                  },
+                  "id": "13f35473-3db8-4683-b3e1-d3531a184025"
+                }
+              ]
+            },
+            "id": "be6a8bbc-2464-4362-9762-aa5b22147cbb"
+          }
+        ],
+        "true7": [],
+        "true8": [],
+        "true9": [],
+        "true10": [],
+        "true11": [],
+        "true12": [],
+        "true13": [],
+        "true14": [],
+        "true15": [],
+        "false": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true,
+              "__label": "enemy_activation"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": false
+                  },
+                  "id": "e050814d-8420-4730-8022-d758cabaaa22"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "26",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": false
+                  },
+                  "id": "6039c4f9-ae60-450f-a8fd-626945d9e0b8"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "15730af8-166a-485a-afb4-9e15eb722fa9"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "32",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "dfa2fd03-00e4-4d4a-84a9-1335cb9c5171"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "35",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "b70b8438-9e80-42fc-b6bd-68085ba246a8"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "38",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "a4f6eb71-0988-4406-bb9c-966b9cc2326d"
+                }
+              ]
+            },
+            "id": "36ca9c37-83d0-4a31-b206-a29999f18653"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "start pos",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "pearlite path\nrooms 14->8->6->5->3->1->you\npaths 0->1->2->3->4->5->6"
+                  },
+                  "id": "7fe70492-2208-499a-891f-a2792dba8250"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "24",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "8c48e018-e5f8-4738-8246-42b9c544ccbc"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "ember path\nrooms 14->9->7->5 =>3->1->you => 4->2->you\npaths 0->1->2->3 =>4->5->6   => 7->8->6"
+                  },
+                  "id": "f6f1c1ee-9f53-413a-8983-4314cda647bd"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "27",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "f0fc27fc-b56b-4356-ad97-356c4ca8bec0"
+                }
+              ]
+            },
+            "id": "e4193803-6288-4dcb-8b60-abb9f04ffde2"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "enemy dificulty",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "25",
+                    "value": {
+                      "type": "number",
+                      "value": 10
+                    }
+                  },
+                  "id": "5fa0aea0-da3b-4a85-bc9e-bb240a7c75f7"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "28",
+                    "value": {
+                      "type": "number",
+                      "value": 20
+                    }
+                  },
+                  "id": "c8c7505c-e308-4d43-a5e1-072b9648fc05"
+                }
+              ]
+            },
+            "id": "a3c17459-97bd-4eda-9cea-8f51f8e5b73e"
+          }
+        ]
+      },
+      "id": "38c07834-60d1-484a-8dc8-3adfb699a1a2"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "55",
+        "value": {
+          "type": "number",
+          "value": -16
+        }
+      },
+      "id": "64275ba0-0c72-48f6-9396-8844789e9e2f"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "60",
+              "value": {
+                "type": "number",
+                "value": 3
+              },
+              "__collapse": true
+            },
+            "id": "6f5e21e0-54f0-47a3-b50b-ff35e68711a5"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "61",
+              "value": {
+                "type": "number",
+                "value": 3
+              },
+              "__collapse": true
+            },
+            "id": "e71497f7-3174-485d-b90f-34803f5dfba3"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "62",
+              "value": {
+                "type": "number",
+                "value": 3
+              },
+              "__collapse": true
+            },
+            "id": "fd26d235-aaff-497a-b675-b90850e437e5"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "63",
+              "value": {
+                "type": "number",
+                "value": 3
+              },
+              "__collapse": true
+            },
+            "id": "0c7d4d0c-cf98-48b0-9dc5-1905c2210eff"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "64",
+              "value": {
+                "type": "number",
+                "value": 3
+              },
+              "__collapse": true
+            },
+            "id": "f0d5b5b5-7b6f-4e7d-9c78-2c672f8bb7aa"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "65",
+              "value": {
+                "type": "number",
+                "value": 10
+              },
+              "__collapse": true
+            },
+            "id": "4ec8d32a-a449-47ba-a589-a03a7f780e79"
+          }
+        ]
+      },
+      "id": "667d2c28-283c-4f8b-bd18-a90d5925df3d"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "72",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "adf593cb-8d1d-4c6e-a553-ad9bdd931da9"
+    }
+  ]
+}

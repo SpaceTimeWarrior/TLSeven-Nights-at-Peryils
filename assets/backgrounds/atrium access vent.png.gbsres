@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "73f6e479-e1b7-4cf9-84f9-bb81aa80fcd3",
+  "name": "atrium access vent",
+  "symbol": "bg_atrium_access_vent",
+  "tileColors": "",
+  "filename": "atrium access vent.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

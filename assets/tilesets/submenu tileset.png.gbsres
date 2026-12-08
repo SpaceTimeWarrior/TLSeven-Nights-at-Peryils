@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "18cdae34-0ff9-471e-afe6-1adae0534507",
+  "name": "submenu tileset",
+  "symbol": "tileset_submenu_tileset",
+  "width": 2,
+  "height": 2,
+  "imageWidth": 16,
+  "imageHeight": 16,
+  "filename": "submenu tileset.png"
+}

@@ -1,0 +1,28 @@
+{
+  "_resourceType": "script",
+  "id": "b77afff6-01f8-4777-95a4-08a5f6021b3d",
+  "name": "goto camera selection",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_6",
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "f25eaef8-7b0a-4c48-9b44-7d402435317f",
+        "x": {
+          "type": "number",
+          "value": 12
+        },
+        "y": {
+          "type": "number",
+          "value": 8
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "d43647c8-596e-48f7-ad2a-742f53963a85"
+    }
+  ]
+}

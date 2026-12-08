@@ -1,0 +1,42 @@
+{
+  "_resourceType": "scene",
+  "id": "c02d8f7e-9a33-44d7-876f-cf9f1d1d5e97",
+  "_index": 18,
+  "name": "story/game intro",
+  "backgroundId": "cf205710-3788-4af2-b88e-616d939d4b69",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "default-bg-1",
+    ""
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_0",
+  "x": 272,
+  "y": 88,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "a2daa30d-950b-4b98-8365-ff0b7df88de8"
+      },
+      "id": "2c084edd-703e-4cea-a1c9-1d712f9e71c4"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "green",
+  "playerSpriteSheetId": "057b022a-206f-498e-8f88-3e08817fabc8"
+}

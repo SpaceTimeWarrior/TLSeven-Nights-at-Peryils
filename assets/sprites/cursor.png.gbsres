@@ -1,0 +1,156 @@
+{
+  "_resourceType": "sprite",
+  "id": "bd996d0a-11f5-45ea-9c4f-0dcf13c792c1",
+  "name": "cursor",
+  "symbol": "sprite_cursor",
+  "states": [
+    {
+      "id": "32ac789a-b602-48e6-9c11-83338b37745b",
+      "name": "",
+      "animationType": "cursor",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "4acd7e73-811e-4cc0-a1d2-f63bb1ad5f56",
+          "frames": [
+            {
+              "id": "767eca66-4593-47e4-8bae-d1fc2ffeedb8",
+              "tiles": [
+                {
+                  "id": "0c8fd0c4-5308-45d8-91b1-13870de70105",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "9cd6cd24-c706-4127-b28d-2dd95599c63b",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "083e3e4e-c42e-466e-ad02-6575324a657f",
+          "frames": [
+            {
+              "id": "55ec6e7e-406e-46e8-a4cb-b4a4ea616be9",
+              "tiles": [
+                {
+                  "id": "ab2bfdaf-6a5b-4210-8c66-d57036357afd",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "fb934749-4745-43d6-ad0e-61a2559cbebf",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7b8f4a61-b6ee-4c53-b334-3d319c6739d4",
+          "frames": [
+            {
+              "id": "1400b7b4-3520-4cee-9f29-de672d8de49d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8d741920-7581-42d1-84e3-7ee8deb12ba9",
+          "frames": [
+            {
+              "id": "c8c5c826-1601-4e86-a32e-c204a93b09f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "421fa822-9cf5-4b82-adcc-e4f059dd6b08",
+          "frames": [
+            {
+              "id": "8e98189d-29ce-40d9-beb4-cb798ff938c5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bc16a4e3-cf05-408f-9291-1c2f18d05d5c",
+          "frames": [
+            {
+              "id": "fd43d431-6c4a-41be-be98-3dc0e16bc222",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "40c2c3bc-5931-4b48-9cee-f938e5d847f1",
+          "frames": [
+            {
+              "id": "cf31fd2d-416e-4abe-b81c-9c8316d7b510",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "855a679a-ec5b-4fdb-8f7e-a721aa39254a",
+          "frames": [
+            {
+              "id": "ebc65d05-3e94-4ebf-81f0-d49af118f40e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "cursor.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "9e6d2830cbfb07d8dcb2507a74b8f28b06b1eb9b"
+}

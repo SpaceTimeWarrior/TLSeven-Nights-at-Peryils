@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "0c381492-c66b-494b-9577-b010cbfdde52",
+  "name": "impact_door.wav",
+  "symbol": "sound_impact_sound3_wav",
+  "type": "wav",
+  "filename": "impact_door.wav"
+}

@@ -1,0 +1,83 @@
+{
+  "_resourceType": "scene",
+  "id": "4471603e-82d6-4660-afa3-f366b6430de6",
+  "_index": 14,
+  "name": "pre-night/office",
+  "backgroundId": "92517f4c-c9ae-4da6-ad9e-6beaadc17f1d",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f1e+004+0f10+004+0f10+004+0f10+004+0f10+004+0f6+0010+0f4+0010+0f4+0011+0f3+0011+0f3+0010+0f4+0010+0fe+004+0f10+004+0f10+004+0f10+004+0f10+004+0f1a+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_17",
+  "x": 808,
+  "y": 1600,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "48cb68f5-5291-4a6e-9837-725a78753053"
+      },
+      "id": "a6bba94f-d387-4726-9713-1f87056b9cf7"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "1",
+        "value": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "49670ae4-ceea-4827-be1e-14e6c81fe0ef"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_PREP_MENU",
+            "args": {
+              "xnoverlay": 0,
+              "ynoverlay": 16,
+              "color": "black",
+              "xoverlay": 0,
+              "yoverlay": 0,
+              "overlayw": 20,
+              "overlayh": 2,
+              "xsource": 0,
+              "ysource": 16,
+              "__collapse": true
+            },
+            "id": "d39b5493-8eac-4371-96fc-0478b1325f6c"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "01fcb778-18c7-4c8e-9170-ecc99c7cdec3",
+              "$variable[V0]$": {
+                "type": "number",
+                "value": 16
+              },
+              "__collapse": true
+            },
+            "id": "4eee19f1-aecf-4f28-afee-c93b0a2f2645"
+          }
+        ]
+      },
+      "id": "3f58bfa8-7599-4385-831a-62922634f8ca"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

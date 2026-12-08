@@ -1,0 +1,8 @@
+[ 
+	[ "Well, if it isn't Jem!" , 0 ] ,
+	[ "I heard you are from another world" , 2.5 ] ,
+	[ "it is such a shame" , 5.9 ] ,
+	[ "but rules are rules" , 9.6 ],
+	[ "And I have to kill you" , 13.4 ],
+	[ "Good luck. you are going to need it" , 16.8 ],
+]

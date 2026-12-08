@@ -1,0 +1,135 @@
+{
+  "_resourceType": "script",
+  "id": "5ac1316f-e75f-4f39-9d61-642b257c335f",
+  "name": "increment time",
+  "description": "called every time the in game timer is incremented",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_3",
+  "script": [
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "6"
+      },
+      "id": "4076376b-db6e-43de-b277-4d334a99338a"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "gte",
+          "valueA": {
+            "type": "variable",
+            "value": "6"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 60
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "6",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "3e753e59-c448-40e2-9786-c2bf06fd04c9"
+          },
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "7"
+            },
+            "id": "fbf42b86-55ca-4493-8a7d-4df60a5e16ac"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "gt",
+                "valueA": {
+                  "type": "variable",
+                  "value": "7"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 12
+                }
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "7",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "fddbab34-8532-43fb-9ac9-97485569155d"
+                }
+              ],
+              "false": []
+            },
+            "id": "bcb98514-dd55-43e4-82cc-2f9ad46f906c"
+          }
+        ],
+        "false": []
+      },
+      "id": "2a37bb3f-f46f-45ef-a51d-4993e11c37b4"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "7"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 6
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "9769d722-0ec4-4944-a1f8-02e17a1ceb16",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "6839b748-7fd6-4031-860e-9b22fc70b571"
+          }
+        ],
+        "false": []
+      },
+      "id": "ed76a25f-75f8-4b60-8479-23ae47f5c1e3"
+    }
+  ]
+}

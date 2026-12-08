@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ec2a16d7-87c3-40a0-876f-2f322a23e901",
+  "name": "cam2",
+  "symbol": "bg_cam2",
+  "tileColors": "",
+  "filename": "cam2.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

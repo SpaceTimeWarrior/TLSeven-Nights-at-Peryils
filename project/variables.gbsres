@@ -1,0 +1,472 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "cameras and sensors",
+      "symbol": "var_cameras_and_sensors",
+      "flags": {
+        "flag1": "cam 1",
+        "flag2": "cam 2",
+        "flag3": "cam 3",
+        "flag4": "cam 4",
+        "flag5": "cam 5",
+        "flag6": "cam 6",
+        "flag7": "cam 7",
+        "flag8": "cam 8",
+        "flag9": "cam 9",
+        "flag10": "cam 10",
+        "flag11": "cam 11",
+        "flag12": "cam 12",
+        "flag13": "m sensor 1",
+        "flag14": "m sensor 2"
+      }
+    },
+    {
+      "id": "1",
+      "name": "pre-night",
+      "symbol": "var_pre_night"
+    },
+    {
+      "id": "2",
+      "name": "max power",
+      "symbol": "var_max_power"
+    },
+    {
+      "id": "3",
+      "name": "power",
+      "symbol": "var_power"
+    },
+    {
+      "id": "4",
+      "name": "Hud calculations",
+      "symbol": "var_hud_calculations"
+    },
+    {
+      "id": "5",
+      "name": "hud calculations2",
+      "symbol": "var_hud_calculations2"
+    },
+    {
+      "id": "6",
+      "name": "nightmin",
+      "symbol": "var_nightmin"
+    },
+    {
+      "id": "7",
+      "name": "nighthour",
+      "symbol": "var_nighthour"
+    },
+    {
+      "id": "8",
+      "name": "nightnum",
+      "symbol": "var_nightnum"
+    },
+    {
+      "id": "9",
+      "name": "nightminlast",
+      "symbol": "var_nightminlast"
+    },
+    {
+      "id": "10",
+      "name": "nightnumlast",
+      "symbol": "var_nightnumlast"
+    },
+    {
+      "id": "11",
+      "name": "powerlast",
+      "symbol": "var_powerlast"
+    },
+    {
+      "id": "12",
+      "name": "time update timer",
+      "symbol": "var_time_update_timer"
+    },
+    {
+      "id": "13",
+      "name": "time update timer limit",
+      "symbol": "var_time_update_timer_limit"
+    },
+    {
+      "id": "14",
+      "name": "misc_last",
+      "symbol": "var_misc_last"
+    },
+    {
+      "id": "15",
+      "name": "misc",
+      "symbol": "var_misc"
+    },
+    {
+      "id": "16",
+      "name": "left door active",
+      "symbol": "var_left_door_active"
+    },
+    {
+      "id": "17",
+      "name": "left door active last",
+      "symbol": "var_left_door_active_last_0"
+    },
+    {
+      "id": "18",
+      "name": "right door active",
+      "symbol": "var_right_door_active"
+    },
+    {
+      "id": "19",
+      "name": "right door active last",
+      "symbol": "var_right_door_active_last"
+    },
+    {
+      "id": "20",
+      "name": "nighthourlast",
+      "symbol": "var_nighthourlast"
+    },
+    {
+      "id": "21",
+      "name": "calculation values 1",
+      "symbol": "var_calculation_values_1"
+    },
+    {
+      "id": "22",
+      "name": "character id to move",
+      "symbol": "var_character_id_to_move"
+    },
+    {
+      "id": "23",
+      "name": "enemy_pearlite_active",
+      "symbol": "var_enemy_pearlite_active"
+    },
+    {
+      "id": "24",
+      "name": "enemy_pearlite pos",
+      "symbol": "var_enemy_pearlite_pos"
+    },
+    {
+      "id": "25",
+      "name": "enemy_pearlite dificulty",
+      "symbol": "var_enemy_pearlite_dificult"
+    },
+    {
+      "id": "26",
+      "name": "enemy_ember_active",
+      "symbol": "var_enemy_ember_active"
+    },
+    {
+      "id": "27",
+      "name": "enemy_ember_pos",
+      "symbol": "var_enemy_ember_pos"
+    },
+    {
+      "id": "28",
+      "name": "enemy_ember_difficulty",
+      "symbol": "var_enemy_ember_difficulty"
+    },
+    {
+      "id": "29",
+      "name": "enemy_jem_active",
+      "symbol": "var_enemy_jem_active"
+    },
+    {
+      "id": "30",
+      "name": "enemy_jem_pos",
+      "symbol": "var_enemy_jem_pos"
+    },
+    {
+      "id": "31",
+      "name": "enemy_jem_difficulty",
+      "symbol": "var_enemy_jem_difficulty"
+    },
+    {
+      "id": "32",
+      "name": "enemy_cameraman_active",
+      "symbol": "var_enemy_cameraman_active"
+    },
+    {
+      "id": "33",
+      "name": "enemy_cameraman_pos",
+      "symbol": "var_enemy_cameraman_pos"
+    },
+    {
+      "id": "34",
+      "name": "enemy_cameraman_difficulty",
+      "symbol": "var_enemy_cameraman_difficu"
+    },
+    {
+      "id": "35",
+      "name": "enemy_fog_active",
+      "symbol": "var_enemy_fog_active"
+    },
+    {
+      "id": "36",
+      "name": "enemy_fog_pos",
+      "symbol": "var_enemy_fog_pos"
+    },
+    {
+      "id": "37",
+      "name": "enemy_fog_difficulty",
+      "symbol": "var_enemy_fog_difficulty"
+    },
+    {
+      "id": "38",
+      "name": "enemy_feryil_active",
+      "symbol": "var_enemy_feryil_active"
+    },
+    {
+      "id": "39",
+      "name": "enemy_feryil_pos",
+      "symbol": "var_enemy_feryil_pos"
+    },
+    {
+      "id": "40",
+      "name": "enemy_feryil_difficulty",
+      "symbol": "var_enemy_feryil_difficulty"
+    },
+    {
+      "id": "41",
+      "name": "cam_0_entity_path",
+      "symbol": "var_cam_0_entity_path"
+    },
+    {
+      "id": "42",
+      "name": "cam_1_entity_path",
+      "symbol": "var_cam_1_entity_path"
+    },
+    {
+      "id": "43",
+      "name": "cam_2_entity_path",
+      "symbol": "var_cam_2_entity_path"
+    },
+    {
+      "id": "44",
+      "name": "cam_3_entity_path",
+      "symbol": "var_cam_3_entity_path"
+    },
+    {
+      "id": "45",
+      "name": "cam_4_entity_path",
+      "symbol": "var_cam_4_entity_path"
+    },
+    {
+      "id": "46",
+      "name": "cam_5_entity_path",
+      "symbol": "var_cam_5_entity_path"
+    },
+    {
+      "id": "47",
+      "name": "cam_6_entity_path",
+      "symbol": "var_cam_6_entity_path"
+    },
+    {
+      "id": "48",
+      "name": "cam_7_entity_path",
+      "symbol": "var_cam_7_entity_path"
+    },
+    {
+      "id": "49",
+      "name": "cam_8_entity_path",
+      "symbol": "var_cam_8_entity_path"
+    },
+    {
+      "id": "50",
+      "name": "cam_9_entity_path",
+      "symbol": "var_cam_9_entity_path"
+    },
+    {
+      "id": "51",
+      "name": "cam_10_entity_path",
+      "symbol": "var_cam_10_entity_path"
+    },
+    {
+      "id": "52",
+      "name": "cam_11_entity_path",
+      "symbol": "var_cam_11_entity_path"
+    },
+    {
+      "id": "53",
+      "name": "cam_12_entity_path",
+      "symbol": "var_cam_12_entity_path"
+    },
+    {
+      "id": "54",
+      "name": "cam_13_entity_path",
+      "symbol": "var_cam_13_entity_path"
+    },
+    {
+      "id": "55",
+      "name": "enemy offset counter",
+      "symbol": "var_enemy_offset_counter"
+    },
+    {
+      "id": "56",
+      "name": "enemy random",
+      "symbol": "var_enemy_random"
+    },
+    {
+      "id": "57",
+      "name": "door danger",
+      "symbol": "var_door_danger"
+    },
+    {
+      "id": "58",
+      "name": "ember path selector",
+      "symbol": "var_ember_path_selector"
+    },
+    {
+      "id": "59",
+      "name": "cam_0_2_entity_path",
+      "symbol": "var_cam_0_2_entity_path"
+    },
+    {
+      "id": "60",
+      "name": "enemy_pearlite_HP",
+      "symbol": "var_enemy_pearlite_hp"
+    },
+    {
+      "id": "61",
+      "name": "enemy_ember_HP",
+      "symbol": "var_enemy_ember_hp"
+    },
+    {
+      "id": "62",
+      "name": "enemy_jem_HP",
+      "symbol": "var_enemy_jem_hp"
+    },
+    {
+      "id": "63",
+      "name": "enemy_cameraman_HP",
+      "symbol": "var_enemy_cameraman_hp"
+    },
+    {
+      "id": "64",
+      "name": "enemy_fog_HP",
+      "symbol": "var_enemy_fog_hp"
+    },
+    {
+      "id": "65",
+      "name": "enemy_feryil_HP",
+      "symbol": "var_enemy_feryil_hp"
+    },
+    {
+      "id": "66",
+      "name": "enemy_pearlite_axed",
+      "symbol": "var_enemy_pearlite_axed"
+    },
+    {
+      "id": "67",
+      "name": "enemy_ember_axed",
+      "symbol": "var_enemy_ember_axed"
+    },
+    {
+      "id": "68",
+      "name": "enemy_jem_axed",
+      "symbol": "var_enemy_jem_axed"
+    },
+    {
+      "id": "69",
+      "name": "enemy_cameraman_axed",
+      "symbol": "var_enemy_cameraman_axed"
+    },
+    {
+      "id": "70",
+      "name": "enemy_fog_axed",
+      "symbol": "var_enemy_fog_axed"
+    },
+    {
+      "id": "71",
+      "name": "enemy_feryil_axed",
+      "symbol": "var_enemy_feryil_axed"
+    },
+    {
+      "id": "72",
+      "name": "jem path_done",
+      "symbol": "var_jem_path_done"
+    },
+    {
+      "id": "73",
+      "name": "cam_0_3_entity_path",
+      "symbol": "var_cam_0_3_entity_path"
+    },
+    {
+      "id": "74",
+      "name": "fog cam goto",
+      "symbol": "var_fog_cam_goto"
+    },
+    {
+      "id": "75",
+      "name": "pay 1",
+      "symbol": "var_pay_1"
+    },
+    {
+      "id": "76",
+      "name": "money",
+      "symbol": "var_money"
+    },
+    {
+      "id": "77",
+      "name": "pay 2",
+      "symbol": "var_pay_2"
+    },
+    {
+      "id": "78",
+      "name": "pay 3",
+      "symbol": "var_pay_3"
+    },
+    {
+      "id": "79",
+      "name": "total pay",
+      "symbol": "var_total_pay"
+    },
+    {
+      "id": "80",
+      "name": "time scale",
+      "symbol": "var_time_scale"
+    },
+    {
+      "id": "81",
+      "name": "heard message",
+      "symbol": "var_heard_message"
+    },
+    {
+      "id": "e728df8f-f466-4995-8bf9-40c515adb994__L0",
+      "name": "Local 0",
+      "symbol": "var_local_0"
+    },
+    {
+      "id": "2fec09c0-73f5-470a-a77b-3cb460b28986__L0",
+      "name": "Local 0",
+      "symbol": "var_local_1"
+    },
+    {
+      "id": "9769d722-0ec4-4944-a1f8-02e17a1ceb16__L0",
+      "name": "axed",
+      "symbol": "var_axed"
+    },
+    {
+      "id": "9769d722-0ec4-4944-a1f8-02e17a1ceb16__L1",
+      "name": "single digits",
+      "symbol": "var_single_digits"
+    },
+    {
+      "id": "9769d722-0ec4-4944-a1f8-02e17a1ceb16__L2",
+      "name": "tens digits",
+      "symbol": "var_tens_digits"
+    },
+    {
+      "id": "9769d722-0ec4-4944-a1f8-02e17a1ceb16__L3",
+      "name": "hundreds digits",
+      "symbol": "var_hundreds_digits"
+    },
+    {
+      "id": "82",
+      "name": "save slot",
+      "symbol": "var_save_slot"
+    },
+    {
+      "id": "83",
+      "name": "save override",
+      "symbol": "var_save_override"
+    }
+  ],
+  "constants": []
+}

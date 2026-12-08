@@ -1,0 +1,451 @@
+{
+  "_resourceType": "actor",
+  "id": "b7d257ad-5c98-4237-ae09-346ae4e6f57e",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "057b022a-206f-498e-8f88-3e08817fabc8",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_37",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "down"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "L0"
+            },
+            "id": "5a415ac0-d067-4e8c-bce8-d7be5035508f"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L0",
+              "value": {
+                "type": "mod",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              }
+            },
+            "id": "48f2cadf-2078-46b1-9bf3-7f83ffcacabc"
+          }
+        ]
+      },
+      "id": "ddbf4e9e-70e6-492f-b824-5db5cbcbb718"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "up"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_DEC_VALUE",
+            "args": {
+              "variable": "L0"
+            },
+            "id": "72af24be-ef93-4f91-84c7-a8f87b40a68f"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L0",
+              "value": {
+                "type": "mod",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              }
+            },
+            "id": "46012964-9abc-4a97-be1c-0c1b743e6ab7"
+          }
+        ]
+      },
+      "id": "d33fd605-14bc-464e-aec4-29f163c2f4d8"
+    },
+    {
+      "command": "EVENT_SWITCH",
+      "args": {
+        "variable": "L0",
+        "choices": 2,
+        "__collapseCase0": false,
+        "__collapseCase1": false,
+        "__collapseCase2": false,
+        "__collapseCase3": false,
+        "__collapseCase4": false,
+        "__collapseCase5": false,
+        "__collapseCase6": false,
+        "__collapseCase7": false,
+        "__collapseCase8": false,
+        "__collapseCase9": false,
+        "__collapseCase10": false,
+        "__collapseCase11": false,
+        "__collapseCase12": false,
+        "__collapseCase13": false,
+        "__collapseCase14": false,
+        "__collapseCase15": false,
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true0": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 3
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 3
+                    },
+                    "tilesetId": "18cdae34-0ff9-471e-afe6-1adae0534507",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "6e9c1e55-81bb-4a4d-8fe1-137a64e03763"
+                },
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 3
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 4
+                    },
+                    "tilesetId": "18cdae34-0ff9-471e-afe6-1adae0534507",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "bc90c7ca-5566-422f-a686-c26f23458122"
+                }
+              ]
+            },
+            "id": "783196eb-f421-4030-acbb-b55697612a5d"
+          }
+        ],
+        "true1": [],
+        "true2": [],
+        "true3": [],
+        "true4": [],
+        "true5": [],
+        "true6": [],
+        "true7": [],
+        "true8": [],
+        "true9": [],
+        "true10": [],
+        "true11": [],
+        "true12": [],
+        "true13": [],
+        "true14": [],
+        "true15": [],
+        "false": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 3
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 3
+                    },
+                    "tilesetId": "18cdae34-0ff9-471e-afe6-1adae0534507",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "935e86b8-102d-4ae8-ad2a-44f8de6cec65"
+                },
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 3
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 4
+                    },
+                    "tilesetId": "18cdae34-0ff9-471e-afe6-1adae0534507",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "17c760e0-f8a4-4c46-b546-1efd2fcff7ad"
+                }
+              ]
+            },
+            "id": "48d6c952-5499-4055-8f34-f24eef920a4a"
+          }
+        ]
+      },
+      "id": "feb52140-d5fd-4550-b23a-e0e79eb3394f"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "a2daa30d-950b-4b98-8365-ff0b7df88de8"
+            },
+            "id": "b327ae8f-b340-4101-9a7f-6a01eebddccf"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Demo unlocked\nAll cameras are\nunlocked",
+                "unlimited cameras\nunlocked",
+                "Demo instructions\nphase 1:Dayshift\ngo throughout the",
+                "testing facility\nactivating cameras\nyou will need",
+                "for the night.\ninteract with the\noffice desk to",
+                "start the night\nand start phase 2",
+                "press @ to \ninteract with \nobjects"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__comment": false
+            },
+            "id": "6076de33-b23a-464c-9e0c-e7754d46b740"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "phase 2-office\npress @ to close\nthe left door",
+                "press # to close\nthe right door",
+                "press start to\nopen the camera\nselector",
+                "active cameras and\nsensors as well as\ndoors use power",
+                "pressing @ on a\nenemy robot will\nkill said robot",
+                "but your payment\nwill suffer"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__comment": false
+            },
+            "id": "9c336b11-4119-4de4-af29-50b5d9ea7a77"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "phase 2-camera\ninteract with\nenemy units with",
+                "@ will tell the \nenemy robot to\ndisengage and ",
+                "return to work",
+                "pressing # will\nreturn to the\ncamera select"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__comment": false
+            },
+            "id": "08903f5c-f3fa-46fc-8701-e7f39bb31666"
+          },
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "80",
+              "items": 4,
+              "option1": "5 minutes",
+              "option2": "8 hours",
+              "option3": "10 minutes",
+              "option4": "2.5 minutes",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue",
+              "cancelOnLastOption": true
+            },
+            "id": "d9e2acfb-6972-4f62-9443-107dbdb43efe"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "76",
+              "value": {
+                "type": "number",
+                "value": 200
+              }
+            },
+            "id": "29ae124d-b95b-47a3-8653-ff3da5a4cc12"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "4471603e-82d6-4660-afa3-f366b6430de6",
+              "x": {
+                "type": "number",
+                "value": 11
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "eb837533-c2ff-4de8-bd78-5850ef02ed66"
+          }
+        ]
+      },
+      "id": "897c2d2a-9a3a-42b5-92bf-b194e06f2132"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "8ed3edcf-56b8-48ee-bb0d-9aec7eaebe66",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "501c9c36-6dc0-409a-b5c9-6404482246e7"
+          }
+        ]
+      },
+      "id": "c975c067-f2f9-4f9f-b07d-4aac824f9c8a"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 14,
+  "y": 6,
+  "_index": 0
+}

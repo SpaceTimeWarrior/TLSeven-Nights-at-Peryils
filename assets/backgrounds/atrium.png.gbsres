@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "f9244861-99bf-448c-8eea-658a2a269f52",
+  "name": "atrium",
+  "symbol": "bg_atrium",
+  "tileColors": "",
+  "filename": "atrium.png",
+  "width": 60,
+  "height": 36,
+  "imageWidth": 480,
+  "imageHeight": 288
+}

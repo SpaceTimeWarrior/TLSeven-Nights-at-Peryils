@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "dac52896-6768-4109-9b10-64376568a896",
+  "name": "camera layout2",
+  "symbol": "bg_camera_layout2",
+  "tileColors": "",
+  "filename": "camera layout2.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "441c08b1-22ea-47be-891a-dd43422dbe09",
+  "name": "office night",
+  "symbol": "bg_office_night",
+  "tileColors": "001d4+",
+  "filename": "office night.png",
+  "width": 26,
+  "height": 18,
+  "imageWidth": 208,
+  "imageHeight": 144
+}

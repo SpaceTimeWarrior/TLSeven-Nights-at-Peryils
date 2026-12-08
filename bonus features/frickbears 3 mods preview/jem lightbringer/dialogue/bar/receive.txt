@@ -1,0 +1,38 @@
+{
+	"GENERIC":
+	[
+		["Oh, thank you.", "Jem"],
+		["Thanks, though. Why don't we get the H$#% out of here?", "Jem"]
+	],
+	"Fritz":
+	[
+		["(Oh they have a animatronic why not use this item I \"borrowed\" to study her)","Fritz"],
+		["Fritz tried to use a deathcoin on jem. she seemed to go limp with her mouth open", ""],
+		["Looks like ok fur...sturdy skeleton...life like mouth...but where is the aggressuity dial", "Fritz"],
+		["fritz starts to frisk jem starting with the shoulders working doen and stopping near hips", ""],
+		["jem closed her mouth and punched Fritz in the face...Tipsy gave Fritz a diapproving look",""],
+		["I am not a robot you lunatic...but I might need someone else to get out of here","Jem"],
+		["You look like one...like a beutiful foxy...and thank you I accept your response","Fritz"],
+		["...thank you ... I guess but please don't put your head in my mouth again unless you want to lose it","Jem"],
+		["...got it...(not really)","Fritz"],
+		["and before you get any Ideas I am married to someone else","Jem"],
+		["looks like I have to add a few more rules for y'all after this","Tipsy"],
+		["...I'll tell you what if we survive this I will make you a custom animatronic","Jem"],
+		["(Fritz looks at Jem like some sort of goddess) OK","Fritz"]
+	],
+	"Jeremy":
+	[
+		["Oh my what happened to you to get here...did you trip into a wood chipper or something","Jem"],
+		["no, no , no ... my face is a seperate incident, a withered bonnie got me. what happened to you","Jeremy"],
+		["someone killed me when I tried to take a few animatronics to fix my starship","Jem"],
+		["they attacked from behind so I couldn't see their face...whoever did this is a F#$ing coward","Jem"],
+		["oh should we get going","Jeremy"],
+		["yes, please","Jem"]
+	],
+	"Old Man Consequences":
+	[
+		["Hello again did you catch anything recently","Jem"],
+		["No, but I appreciate the thought","Old Man"]
+	]
+
+} 

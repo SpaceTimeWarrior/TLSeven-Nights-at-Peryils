@@ -1,0 +1,45 @@
+robot cheat sheet
+special rooms 0=office, 14 = robot work area. 13 = data center (otherwise uses normal cameras)
+(normal movement robots)
+Serial number:PM-RB-6667
+Codename: Ember
+14->9->7->5 ->branch
+A->=>3->1->0
+B->4->2->0
+(branch is a 5o/5o chance)
+
+Serial number:PM-RB-0100
+Codename: Pearlite
+14->8->6->5->3->1->0
+
+Serial number:PM-RB-Proto2
+Codename: Jem
+jem starts by moving to 8 or 9(balancing is the reasoning for this)
+then teleports to 11->5
+if night 4+(full version) and peryil is still alive - 5->12->13( if it reaches 13 your pay will be halved and can't get the good ending)
+if night 4 or earlier or peryil is dead 5->10->0
+
+(effect robots)-once deactivated they are deactivated for the night unless reactivated by another effect
+Serial number:LBI-DRNE-0012
+Codename: cameraman-drone like robot that adds new robots(taken from the deactivated effect robots/danger robots) if interacted with and chooses a random non-special room
+the demo has this robot deactivated even though it is supposed to be active that night
+
+Serial number:LBI-RDR-555
+Codename: fog-when they move rooms they cause the camera to be static and its movement is cyclical
+14(once)->9->7->5->4->2->4->5->3->1->5->6->8->9
+
+(danger/summoned entities)
+Serial number:????
+Codename: feryil-goes in a straight path from where cameraman was to you shooting them causes them to go into a agressive state and will kill once they reach the office
+
+
+night data
+robots move based on percentages per time tick. if selected it then checks if the slot is open otherwise it stalls until it is open. effect robots are exempt but only one will be active in a room at once
+night 0: Ember 10%, pearlite 20%
+night 1: Ember 10%, pearlite 10%
+night 2: Ember 10%, pearlite 20%, cameraman 33%
+night 3: Ember 30%, pearlite 30%, jem 10%, cameraman 33%
+night 4: Ember 50%, pearlite 50%, jem 30%, fog 45%, cameraman 33%
+night 5: Ember 80%, pearlite 80%, jem 60%, fog 50% cameraman 66%
+night 6: Ember 50%, pearlite 50%, jem 60%, fog 50% cameraman 33%, feryil(if summoned) 90% (the swap fest night. peryil will be swapping robot path data to try to find the root as the error doesn't happen in normal testing conditions)
+night 7: Ember 80%, pearlite 80%, jem 80%, fog 50% cameraman 80%, feryil(if summoned) 90% (the laser will be swapped out with one that will do damage but a hacker is trying to kill you. but once a enemy is destroyed they can no longer be summoned. this night also doesn't have a pay reduction for destroying robots)

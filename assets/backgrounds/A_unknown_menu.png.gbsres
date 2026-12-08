@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "24201fb6-8261-4a0b-ba0e-89c2f470c921",
+  "name": "A_unknown_menu",
+  "symbol": "bg_a_unknown_menu",
+  "tileColors": "",
+  "filename": "A_unknown_menu.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

@@ -1,0 +1,52 @@
+{
+  "_resourceType": "scene",
+  "id": "34437276-37e6-44d9-8a49-3f2863c4cc02",
+  "_index": 26,
+  "name": "pre-night/Data center",
+  "backgroundId": "ec51ea57-0dae-493c-8290-bc3dec75fd67",
+  "tilesetId": "",
+  "width": 40,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f12+004+0f24+004+0f20+00c+0f1c+00c+0f18+0014+0f14+0014+0f12+0018+0f10+0018+0f10+0018+0f10+0018+0fe+00a+0f8+00a+0fc+00a+0f8+00a+0fa+00a+0fc+00a+0f8+00a+0fc+00a+0f8+00a+0fc+00a+0f8+00a+0fc+00a+0f8+00a+0fc+00a+0f8+00a+0fc+00a+0f8+00a+0fc+00a+0f8+00a+0fc+00a+0fa+008+0fc+008+0fc+008+0fc+008+0fc+00a+0f8+00a+0fc+00a+0f2+002+0f4+00a+0fe+0018+0f10+0018+0f10+0018+0f10+0018+0f12+0014+0f14+0014+0f18+00c+0f1c+00c+0f20+004+0f24+004+0f62+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_28",
+  "x": 1272,
+  "y": 1976,
+  "script": [
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 16,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 2,
+        "xsource": 0,
+        "ysource": 34
+      },
+      "id": "9fbebfcb-6ffd-4bb5-ba00-5f39a8f5f8e7"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "01fcb778-18c7-4c8e-9170-ecc99c7cdec3",
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 34
+        },
+        "__collapse": false
+      },
+      "id": "de523c84-8c35-47e0-8618-6d232382e083"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

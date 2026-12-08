@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "c3d648f3-6cb5-432f-9010-b88d79764340",
+  "name": "title demo",
+  "symbol": "bg_title_demo",
+  "tileColors": "",
+  "filename": "title demo.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

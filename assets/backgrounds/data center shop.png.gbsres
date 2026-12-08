@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ec51ea57-0dae-493c-8290-bc3dec75fd67",
+  "name": "data center shop",
+  "symbol": "bg_data_center_shop",
+  "tileColors": "",
+  "filename": "data center shop.png",
+  "width": 40,
+  "height": 36,
+  "imageWidth": 320,
+  "imageHeight": 288
+}

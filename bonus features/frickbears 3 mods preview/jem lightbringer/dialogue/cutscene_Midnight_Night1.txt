@@ -1,0 +1,39 @@
+{"DIALOGUE":
+	[
+		["Well, that's one shift down...", "Jem"],
+		["_skip"],
+		["Now I can finally go...wait what did they do to my ship.", "Jem"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Lovely just lovely.", "Jem"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Overtime!? But-", "Jem"],
+		["Bah, quit your whining! You're still getting paid for this, you know.", "The Boss"],
+		["No, that isn't...you even put a bomb on my neck remember", "Jem"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_skip", true],
+		["Hey hey, wait, what about my-", "Jem"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["...Guess I'm working overtime.", "Jem"],
+		["_func", [["salvage"]]]
+	]
+} 

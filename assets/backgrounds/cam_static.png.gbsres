@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "b87791f1-e00a-41a8-a40e-e6fbc433be94",
+  "name": "cam_static",
+  "symbol": "bg_cam_static",
+  "tileColors": "",
+  "filename": "cam_static.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

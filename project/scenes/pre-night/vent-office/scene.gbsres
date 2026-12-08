@@ -1,0 +1,52 @@
+{
+  "_resourceType": "scene",
+  "id": "c908ef16-6d7e-4bc5-9e69-876460f87b1d",
+  "_index": 20,
+  "name": "pre-night/vent-office",
+  "backgroundId": "0e5b1c77-7ec7-45da-8c6b-4ded19b1cb48",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f6e+002+0f9+0013+0f!0013+0f!0013+0f!0013+0fa0+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_22",
+  "x": 1016,
+  "y": 1600,
+  "script": [
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 16,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 2,
+        "xsource": 0,
+        "ysource": 16
+      },
+      "id": "14f03847-e6d4-4a99-8f16-8fe0e9ca92ab"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "01fcb778-18c7-4c8e-9170-ecc99c7cdec3",
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 16
+        },
+        "__collapse": false
+      },
+      "id": "b2294d91-1fbc-4575-b740-4a6aea338c15"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

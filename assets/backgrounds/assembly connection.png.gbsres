@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e9eb13f1-b261-43b2-9538-1b4f2f14d5e5",
+  "name": "assembly connection",
+  "symbol": "bg_assembly_connection",
+  "tileColors": "",
+  "filename": "assembly connection.png",
+  "width": 20,
+  "height": 36,
+  "imageWidth": 160,
+  "imageHeight": 288
+}

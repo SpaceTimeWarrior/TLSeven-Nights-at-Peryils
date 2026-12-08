@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "0e5b1c77-7ec7-45da-8c6b-4ded19b1cb48",
+  "name": "office access vent",
+  "symbol": "bg_office_access_vent",
+  "tileColors": "",
+  "filename": "office access vent.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

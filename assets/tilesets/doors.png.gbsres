@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "46647bb2-0935-487a-ae65-a3bbcb9fc251",
+  "name": "doors",
+  "symbol": "tileset_doors",
+  "width": 10,
+  "height": 22,
+  "imageWidth": 80,
+  "imageHeight": 176,
+  "filename": "doors.png"
+}

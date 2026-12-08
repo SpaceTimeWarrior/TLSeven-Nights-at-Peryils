@@ -1,0 +1,66 @@
+{
+  "_resourceType": "script",
+  "id": "753461e8-0730-44d0-9bb0-3290886b825d",
+  "name": "new room",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_4",
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "9",
+        "value": {
+          "type": "number",
+          "value": -87
+        }
+      },
+      "id": "4a637f01-5592-41df-984f-001afccbe30d"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "10",
+        "value": {
+          "type": "number",
+          "value": -87
+        }
+      },
+      "id": "ce34b9c8-399e-401c-b7ff-7119d2f82f02"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "11",
+        "value": {
+          "type": "number",
+          "value": -87
+        }
+      },
+      "id": "0577e37e-cd25-47dd-80a6-7e09008ed111"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "14",
+        "value": {
+          "type": "number",
+          "value": -87
+        }
+      },
+      "id": "4f9e1e15-2d66-4421-9d79-1b86bb9448bd"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "20",
+        "value": {
+          "type": "number",
+          "value": -87
+        }
+      },
+      "id": "7df09029-740f-4612-85b7-1cfd84ecfe50"
+    }
+  ]
+}

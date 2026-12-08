@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "f28e9cb3-39ab-4ef1-a543-ac23dd071166",
+  "name": "camera offline",
+  "symbol": "bg_camera_offline",
+  "tileColors": "",
+  "filename": "camera offline.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

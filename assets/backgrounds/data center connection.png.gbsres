@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "8c41d4f7-d51a-4469-a749-3fc88c43745a",
+  "name": "data center connection",
+  "symbol": "bg_data_center_connection",
+  "tileColors": "",
+  "filename": "data center connection.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

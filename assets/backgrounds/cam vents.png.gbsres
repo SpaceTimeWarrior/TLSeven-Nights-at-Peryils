@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "2e3a16ad-a1dc-40d1-bd5b-b2f1f529bad2",
+  "name": "cam vents",
+  "symbol": "bg_cam_vents",
+  "tileColors": "",
+  "filename": "cam vents.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

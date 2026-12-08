@@ -1,0 +1,9 @@
+{
+	"DIALOGUE":
+		[
+			"...Listen, kid.",
+			"You gotta move on"
+		],
+	"FIRST_PERSON":"true",
+	"PHOTO_CAPTION":"I will see you again I swear"
+} 

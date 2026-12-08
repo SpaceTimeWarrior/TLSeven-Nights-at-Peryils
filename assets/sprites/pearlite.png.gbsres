@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "2ea780ae-4c14-4618-a863-1bd65b79b2eb",
+  "name": "pearlite",
+  "symbol": "sprite_pearlite",
+  "states": [
+    {
+      "id": "cdde5f4d-3909-4d05-a7b4-0efaffd94bb9",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "724dbf83-95a6-4b79-ab55-8e093dbf07b6",
+          "frames": [
+            {
+              "id": "1df5720d-60ac-43e9-81f3-2ed350a9be7e",
+              "tiles": [
+                {
+                  "id": "7fe6440c-ecac-4e6a-b0af-2508cd632265",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "1d8f5ae8-22d9-4549-af1c-5957816cd05a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0f490a4e-3c60-4884-ac53-c3eddfed07db",
+          "frames": [
+            {
+              "id": "86979d4e-115e-4869-99a9-df7f12e44430",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b840fa41-6370-41fb-be98-3e392084b511",
+          "frames": [
+            {
+              "id": "356a0124-7e9d-4b1e-9957-04efc0ec757f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e077df80-61de-4bd2-8b68-339562dfa41d",
+          "frames": [
+            {
+              "id": "efe69ecf-6b12-4a85-8ec5-d38d16d926be",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2e6de200-a035-4413-be05-40e728e3bf19",
+          "frames": [
+            {
+              "id": "4cc4dccb-034d-414a-a50c-c64335e2a12f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d5152152-f0e1-48a3-9944-b44b994caeb9",
+          "frames": [
+            {
+              "id": "9a05188e-dc69-4e79-84bf-8b72511bd9e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "76e20e95-1acd-4308-a3ee-542d726e9aac",
+          "frames": [
+            {
+              "id": "fa5b2d2b-b54e-41ba-932b-c57a9e5308d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6887e658-14c4-4676-90af-4a91e801a15a",
+          "frames": [
+            {
+              "id": "1aa8c57f-e28a-4d8b-aacf-81e00cd69fcd",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "pearlite.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "f9d5f9426b1783dafd0942f75c183013616090c6"
+}

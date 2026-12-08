@@ -1,0 +1,52 @@
+{
+  "_resourceType": "scene",
+  "id": "609db1a7-c7e7-48e3-bf57-245acf9ec2a6",
+  "_index": 21,
+  "name": "pre-night/atrium vent",
+  "backgroundId": "73f6e479-e1b7-4cf9-84f9-bb81aa80fcd3",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f6e+002+0f8+0050+0fa0+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_23",
+  "x": 1656,
+  "y": 1600,
+  "script": [
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 16,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 2,
+        "xsource": 0,
+        "ysource": 16
+      },
+      "id": "353a7e54-42b0-4937-b7a8-1808c52d35b0"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "01fcb778-18c7-4c8e-9170-ecc99c7cdec3",
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 16
+        },
+        "__collapse": false
+      },
+      "id": "26cc1aad-95d4-4d3f-9215-b55b058b3c9e"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

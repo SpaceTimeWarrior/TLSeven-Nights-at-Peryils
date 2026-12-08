@@ -1,0 +1,30 @@
+night 0 dialog-regardless of win/lose still gives the same result
+robots active - ember(10%move),pearlite(20%move)
+(peryil is pronounced as the word peril)
+???(peryil) - 
+one of our contractors have been having errors in their robot repair workers. they sent us the malfunctioning robots to be analyzed but we need someone to watch over until the morning since the testing facility is still being built we have pre placed cameras that have a laser based command system to tell the robots to go back to work.
+
+system -
+press A to close the right door in office
+press B to close the left door in office
+press start to open camera select
+
+>>>(peryil)-
+we have not been told on what exactly is wrong so be prepared for anything (although I dispise their taste in what coverings they used for their mech)
+
+post night- 
+newspaper:long time security worker found dead due to a heart attack, family is in mourning...
+new security job available
+
+night 1 dialog
+robots active - ember(10%move),pearlite(10%move)
+email screen: thank you for showing interest I will be sending you the basic application data as after we will need to do a formal interview
+
+(player can choose their race and gender the demo assumes kitsune and male)
+
+ 
+
+
+
+
+

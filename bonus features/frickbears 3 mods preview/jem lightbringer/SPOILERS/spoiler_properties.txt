@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["What're you supposed to be!? some sort of bear?", "Jem"]],
+	"circus_baby": [["_skip"], ["What? Wait, I didn't say anything about-", "Jem"]],
+	"animdude": [["...Uh, hey?", "Jem"], ["Nice tail.", "Animdude"], ["...Thanks?", "Jem"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "Jem"]],
+	"rodney": [["who are you I am new to this universe", "Jem"],["the one and only rodney your best gaming companion","Rodney"],["sounds like one heck of a asset","Jem"],["yes your best a...wait I see what you did there","Rodney"],["who are you again I have no clue what you are talking about, I gave you a complement","Jem"]]
+}
