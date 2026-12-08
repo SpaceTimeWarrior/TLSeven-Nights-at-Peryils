@@ -2,12 +2,12 @@
   "_resourceType": "scene",
   "id": "acf5b175-42e1-444a-8dae-9611ef6f25b4",
   "_index": 39,
-  "name": "story/game intro 2",
-  "backgroundId": "24201fb6-8261-4a0b-ba0e-89c2f470c921",
+  "name": "story/game intro 2-1",
+  "backgroundId": "23a271b7-f35d-4554-9b89-94e1efe4e168",
   "tilesetId": "",
   "width": 20,
   "height": 18,
-  "type": "TOPDOWN",
+  "type": "POINTNCLICK",
   "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
@@ -16,7 +16,19 @@
   "symbol": "scene_47",
   "x": 272,
   "y": 248,
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "84",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "10a136dd-f1c9-495d-9e92-dd5f4de73900"
+    }
+  ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],

@@ -428,6 +428,16 @@
       "symbol": "var_heard_message"
     },
     {
+      "id": "82",
+      "name": "save slot",
+      "symbol": "var_save_slot"
+    },
+    {
+      "id": "83",
+      "name": "save override",
+      "symbol": "var_save_override"
+    },
+    {
       "id": "e728df8f-f466-4995-8bf9-40c515adb994__L0",
       "name": "Local 0",
       "symbol": "var_local_0"
@@ -458,14 +468,9 @@
       "symbol": "var_hundreds_digits"
     },
     {
-      "id": "82",
-      "name": "save slot",
-      "symbol": "var_save_slot"
-    },
-    {
-      "id": "83",
-      "name": "save override",
-      "symbol": "var_save_override"
+      "id": "84",
+      "name": "character",
+      "symbol": "var_character"
     }
   ],
   "constants": []

@@ -1,0 +1,36 @@
+{
+  "_resourceType": "scene",
+  "id": "a7db753f-4f20-4098-b0dc-e7f2b4240bdc",
+  "_index": 49,
+  "name": "story/game intro 2-4",
+  "backgroundId": "24201fb6-8261-4a0b-ba0e-89c2f470c921",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_34",
+  "x": 440,
+  "y": 416,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "84",
+        "value": {
+          "type": "number",
+          "value": 3
+        }
+      },
+      "id": "5053be60-ff5a-448c-a65a-49f8b998627e"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "green"
+}

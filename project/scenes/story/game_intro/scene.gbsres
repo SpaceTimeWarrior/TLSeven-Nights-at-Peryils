@@ -32,6 +32,47 @@
         "customEventId": "a2daa30d-950b-4b98-8365-ff0b7df88de8"
       },
       "id": "2c084edd-703e-4cea-a1c9-1d712f9e71c4"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_REMOVE_INPUT_SCRIPT",
+            "args": {
+              "input": [
+                "a"
+              ]
+            },
+            "id": "95eace2c-52a0-4334-a25f-498f6ccf2234"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "acf5b175-42e1-444a-8dae-9611ef6f25b4",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "46e04d7f-5b25-4c73-9bfc-2e2d746667b8"
+          }
+        ]
+      },
+      "id": "03c64405-65a0-464a-a2b4-bfb17e735278"
     }
   ],
   "playerHit1Script": [],

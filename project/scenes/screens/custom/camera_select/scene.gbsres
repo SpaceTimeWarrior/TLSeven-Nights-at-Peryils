@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "c22bd3b4-1fe8-463f-847c-1ff9b361e33c",
+  "_index": 46,
+  "name": "screens/custom/camera select",
+  "backgroundId": "24201fb6-8261-4a0b-ba0e-89c2f470c921",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_14",
+  "x": 2704,
+  "y": 504,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}
