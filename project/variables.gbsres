@@ -438,6 +438,11 @@
       "symbol": "var_save_override"
     },
     {
+      "id": "84",
+      "name": "character",
+      "symbol": "var_character"
+    },
+    {
       "id": "e728df8f-f466-4995-8bf9-40c515adb994__L0",
       "name": "Local 0",
       "symbol": "var_local_0"
@@ -466,11 +471,6 @@
       "id": "9769d722-0ec4-4944-a1f8-02e17a1ceb16__L3",
       "name": "hundreds digits",
       "symbol": "var_hundreds_digits"
-    },
-    {
-      "id": "84",
-      "name": "character",
-      "symbol": "var_character"
     }
   ],
   "constants": []

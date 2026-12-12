@@ -15,7 +15,7 @@
   "autoFadeSpeed": 1,
   "symbol": "scene_47",
   "x": 272,
-  "y": 248,
+  "y": 240,
   "script": [
     {
       "command": "EVENT_SET_VALUE",

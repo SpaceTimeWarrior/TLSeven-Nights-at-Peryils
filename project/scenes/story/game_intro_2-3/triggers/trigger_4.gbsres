@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "0c889022-3e6d-4a89-86bb-27d0bdfa12b5",
+  "name": "",
+  "prefabId": "",
+  "x": 2,
+  "y": 14,
+  "symbol": "trigger_60",
+  "prefabScriptOverrides": {},
+  "width": 8,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "16299d8d-d1e8-4dcd-99ae-dc9997b75c28",
+        "x": {
+          "type": "number",
+          "value": 8
+        },
+        "y": {
+          "type": "number",
+          "value": 9
+        },
+        "direction": "right",
+        "fadeSpeed": "2"
+      },
+      "id": "dd283487-b020-4f6b-a11f-b9cce22e914b"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 3
+}

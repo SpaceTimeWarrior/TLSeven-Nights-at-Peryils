@@ -14,8 +14,8 @@
   "collisions": "",
   "autoFadeSpeed": 1,
   "symbol": "scene_31",
-  "x": 432,
-  "y": 248,
+  "x": 272,
+  "y": 256,
   "script": [
     {
       "command": "EVENT_SET_VALUE",

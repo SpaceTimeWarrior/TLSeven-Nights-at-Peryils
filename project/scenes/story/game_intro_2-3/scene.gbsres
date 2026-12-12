@@ -3,7 +3,7 @@
   "id": "e89168c1-177d-45d0-a7d0-4f5b2a409376",
   "_index": 48,
   "name": "story/game intro 2-3",
-  "backgroundId": "24201fb6-8261-4a0b-ba0e-89c2f470c921",
+  "backgroundId": "38d43c6b-152e-4ed9-a9a3-b22e888cff1c",
   "tilesetId": "",
   "width": 20,
   "height": 18,
@@ -14,8 +14,8 @@
   "collisions": "",
   "autoFadeSpeed": 1,
   "symbol": "scene_33",
-  "x": 600,
-  "y": 296,
+  "x": 272,
+  "y": 272,
   "script": [
     {
       "command": "EVENT_SET_VALUE",
